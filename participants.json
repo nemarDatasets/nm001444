@@ -1,0 +1,50 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "species": {
+    "Description": "species of the participants"
+  },
+  "age": {
+    "Description": "age of the participant",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "sex of the participant as reported by the participant",
+    "Levels": {
+      "m": "male",
+      "f": "female",
+      "o": "other"
+    }
+  },
+  "handedness": {
+    "Description": "handedness of the participant as determined by Edinburgh Handedness Inventory (EHI)",
+    "Levels": {
+      "l": "left",
+      "r": "right",
+      "a": "ambidextrous"
+    }
+  },
+  "replication": {
+    "Description": "EEGManyLabs replication project",
+    "Levels": {
+      "HaycakHolroy2005": "HaycakHolroy2005",
+      "Eimer1996": "Direct replication of Experiment 2 from Eimer (1996)"
+    }
+  },
+  "tod": {
+    "Description": "Time of day; local time of data collection (HH:MM)"
+  },
+  "lab": {
+    "Description": "EEGManyLabs replication Team ID"
+  },
+  "old_id": {
+    "Description": "Original Participant ID during EEGManyLabs data collection; usually the Team ID + running index"
+  },
+  "education_year": {
+    "Description": "Total years of education; self report"
+  },
+  "education_degree": {
+    "Description": "Highest educational degree; self report"
+  }
+}

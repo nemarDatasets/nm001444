@@ -1,0 +1,93 @@
+{
+  "Name": "EEGManyLabs - Replication Raw Dataset - Eimer1996",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Martin Constant",
+    "Ananya Mandal",
+    "Dariusz Asanowicz",
+    "Bartłomiej Panek",
+    "Ilona Kotlewska",
+    "Motonori Yamaguchi",
+    "Helge Gillmeister",
+    "Dirk Kerzel",
+    "David Luque",
+    "Sara Molinero",
+    "Antonio Vázquez-Millán",
+    "Francesca Pesciarelli",
+    "Eleonora Borelli",
+    "Hanane Ramzaoui",
+    "Melissa Beck",
+    "Bertille Somon",
+    "Andrea Desantis",
+    "M. Concepción Castellanos",
+    "Elisa Martín-Arévalo",
+    "Greta Manini",
+    "Mariagrazia Capizzi",
+    "Ahu Gokce",
+    "Demet Özer",
+    "Efe Soyman",
+    "Ece Yılmaz",
+    "Joshua O Eayrs",
+    "Raquel E London",
+    "Tabitha Steendam",
+    "Christian Frings",
+    "Bernhard Pastötter",
+    "Bence Szaszkó",
+    "Pamela Baess",
+    "Shabnamalsadat Ayatollahi",
+    "Gustavo A León Montoya",
+    "Nicole Wetzel",
+    "Andreas Widmann",
+    "Liyu Cao",
+    "Xueqi Low",
+    "Thiago Leiros Costa",
+    "Leonardo Chelazzi",
+    "Bianca Monachesi",
+    "Siri-Maria Kamp",
+    "Luisa Knopf",
+    "Roxane J. Itier",
+    "Johannes Meixner",
+    "Kerstin Jost",
+    "André Botes",
+    "Carley Braddock",
+    "Danqi Li",
+    "Alicja Nowacka",
+    "Marlo Quenault",
+    "Daniele Scanzi",
+    "Tamar Torrance",
+    "Paul M Corballis",
+    "Gianvito Laera",
+    "Matthias Kliegel",
+    "Dominik Welke",
+    "Faisal Mushtaq",
+    "Yuri G Pavlov",
+    "Heinrich R Liesefeld"
+  ],
+  "Acknowledgements": "We thank all contributing labs for collecting these data and gnode for hosting the dataset.",
+  "HowToAcknowledge": "Please cite the EEGManyLabs whitepaper (https://doi.org/10.1016/j.cortex.2021.03.013) and the replication paper (tbd)",
+  "Funding": [
+    "DFG (PA 4005/1-1) provided to Y.G. Pavlov",
+    "BBSRC (BB/X008428/1) provided to F. Mushtaq"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "curation",
+      "Description": "The EEG data were curated and formatted according to BIDS standard using MNE-BIDS (v.0.16.0) and custom code. Trigger codes and channel names were harmonized, acq_date was changed for deidentification, and the otherwise unchanged raw recordings were exported to consistent BIDS compliant format (BrainVision).",
+      "CodeURL": "https://github.com/dominikwelke/EEGManyLabs-tools"
+    }
+  ],
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.31234/osf.io/3472y_v2",
+    "https://doi.org/10.1016/j.cortex.2021.03.013"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.12751/g-node.crm6lj",
+      "DOI": "10.12751/g-node.crm6lj",
+      "Version": "1.0"
+    }
+  ]
+}

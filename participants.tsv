@@ -1,0 +1,780 @@
+participant_id	species	age	sex	handedness	tod	education_year	education_degree	replication	lab	old_id
+sub-EimB0001	homo sapiens	28	m	r	n/a	n/a	Master	Eimer1996	Auckland	Auckland_participant01
+sub-EimB0002	homo sapiens	30	m	r	n/a	n/a	n/a	Eimer1996	Auckland	Auckland_participant02
+sub-EimB0003	homo sapiens	20	f	r	n/a	n/a	n/a	Eimer1996	Auckland	Auckland_participant03
+sub-EimB0004	homo sapiens	37	m	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant04
+sub-EimB0005	homo sapiens	21	f	r	n/a	n/a	Qce	Eimer1996	Auckland	Auckland_participant05
+sub-EimB0006	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	Auckland	Auckland_participant06
+sub-EimB0007	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	Auckland	Auckland_participant07
+sub-EimB0008	homo sapiens	35	f	a	n/a	n/a	Master	Eimer1996	Auckland	Auckland_participant08
+sub-EimB0009	homo sapiens	20	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant09
+sub-EimB0010	homo sapiens	20	f	l	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant10
+sub-EimB0011	homo sapiens	35	m	r	n/a	n/a	Highschool	Eimer1996	Auckland	Auckland_participant11
+sub-EimB0012	homo sapiens	20	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant12
+sub-EimB0013	homo sapiens	20	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant13
+sub-EimB0014	homo sapiens	19	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant14
+sub-EimB0015	homo sapiens	24	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant15
+sub-EimB0016	homo sapiens	21	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant16
+sub-EimB0017	homo sapiens	27	m	r	n/a	n/a	Master	Eimer1996	Auckland	Auckland_participant17
+sub-EimB0018	homo sapiens	38	m	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant18
+sub-EimB0019	homo sapiens	29	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant19
+sub-EimB0020	homo sapiens	29	m	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant20
+sub-EimB0021	homo sapiens	28	m	r	n/a	n/a	Master	Eimer1996	Auckland	Auckland_participant21
+sub-EimB0022	homo sapiens	22	f	r	n/a	n/a	Arts_Diploma	Eimer1996	Auckland	Auckland_participant22
+sub-EimB0023	homo sapiens	25	f	r	n/a	n/a	Master	Eimer1996	Auckland	Auckland_participant23
+sub-EimB0024	homo sapiens	27	f	r	n/a	n/a	Master	Eimer1996	Auckland	Auckland_participant24
+sub-EimB0025	homo sapiens	23	f	r	n/a	n/a	Bachelor Honours 	Eimer1996	Auckland	Auckland_participant25
+sub-EimB0026	homo sapiens	26	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant26
+sub-EimB0027	homo sapiens	33	f	l	n/a	n/a	Master	Eimer1996	Auckland	Auckland_participant27
+sub-EimB0028	homo sapiens	20	f	a	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant28
+sub-EimB0029	homo sapiens	20	o	r	n/a	n/a	Highschool	Eimer1996	Auckland	Auckland_participant29
+sub-EimB0030	homo sapiens	20	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant30
+sub-EimB0031	homo sapiens	23	m	r	n/a	n/a	Highschool	Eimer1996	Auckland	Auckland_participant31
+sub-EimB0032	homo sapiens	20	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant32
+sub-EimB0033	homo sapiens	21	m	l	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant33
+sub-EimB0034	homo sapiens	21	f	r	n/a	n/a	Bachelor	Eimer1996	Auckland	Auckland_participant34
+sub-EimB0035	homo sapiens	34	m	r	11:00	n/a	Master	Eimer1996	Essex	Essex_participant01
+sub-EimB0036	homo sapiens	20	f	r	13:30	n/a	College	Eimer1996	Essex	Essex_participant02
+sub-EimB0037	homo sapiens	22	f	r	15:00	n/a	College	Eimer1996	Essex	Essex_participant03
+sub-EimB0038	homo sapiens	33	m	r	11:00	n/a	Master	Eimer1996	Essex	Essex_participant04
+sub-EimB0039	homo sapiens	23	f	r	11:00	n/a	Undergraduate	Eimer1996	Essex	Essex_participant05
+sub-EimB0040	homo sapiens	29	f	r	14:30	n/a	Undergraduate	Eimer1996	Essex	Essex_participant06
+sub-EimB0041	homo sapiens	20	m	r	11:00	n/a	Undergraduate	Eimer1996	Essex	Essex_participant07
+sub-EimB0042	homo sapiens	25	f	r	13:30	n/a	Master	Eimer1996	Essex	Essex_participant09
+sub-EimB0043	homo sapiens	28	f	r	17:00	n/a	College	Eimer1996	Essex	Essex_participant10
+sub-EimB0044	homo sapiens	25	f	r	13:30	n/a	Master	Eimer1996	Essex	Essex_participant11
+sub-EimB0045	homo sapiens	25	f	r	17:30	n/a	Master	Eimer1996	Essex	Essex_participant12
+sub-EimB0046	homo sapiens	22	f	r	10:30	n/a	Master	Eimer1996	Essex	Essex_participant13
+sub-EimB0047	homo sapiens	23	f	r	13:30	n/a	Master	Eimer1996	Essex	Essex_participant14
+sub-EimB0048	homo sapiens	22	f	r	16:30	n/a	Master	Eimer1996	Essex	Essex_participant15
+sub-EimB0049	homo sapiens	20	m	r	11:00	n/a	College	Eimer1996	Essex	Essex_participant16
+sub-EimB0050	homo sapiens	20	f	r	13:30	n/a	Undergraduate	Eimer1996	Essex	Essex_participant17
+sub-EimB0051	homo sapiens	37	f	r	16:30	n/a	Doctoral/Phd	Eimer1996	Essex	Essex_participant18
+sub-EimB0052	homo sapiens	25	m	r	10:30	n/a	Undergraduate	Eimer1996	Essex	Essex_participant19
+sub-EimB0053	homo sapiens	25	f	r	13:30	n/a	Master	Eimer1996	Essex	Essex_participant20
+sub-EimB0054	homo sapiens	31	m	r	17:00	n/a	Master	Eimer1996	Essex	Essex_participant21
+sub-EimB0055	homo sapiens	28	f	r	11:00	n/a	Master	Eimer1996	Essex	Essex_participant22
+sub-EimB0056	homo sapiens	24	f	r	14:00	n/a	Undergraduate	Eimer1996	Essex	Essex_participant23
+sub-EimB0057	homo sapiens	18	f	r	10:30	n/a	College	Eimer1996	Essex	Essex_participant24
+sub-EimB0058	homo sapiens	22	f	r	14:00	n/a	Undergraduate	Eimer1996	Essex	Essex_participant25
+sub-EimB0059	homo sapiens	18	f	r	11:30	n/a	High School Or Below	Eimer1996	Essex	Essex_participant26
+sub-EimB0060	homo sapiens	18	f	r	16:30	n/a	Undergraduate	Eimer1996	Essex	Essex_participant27
+sub-EimB0061	homo sapiens	18	f	r	14:00	n/a	College	Eimer1996	Essex	Essex_participant29
+sub-EimB0062	homo sapiens	18	f	r	11:00	n/a	College	Eimer1996	Essex	Essex_participant30
+sub-EimB0063	homo sapiens	19	f	r	11:00	n/a	College	Eimer1996	Essex	Essex_participant31
+sub-EimB0064	homo sapiens	19	f	r	13:30	n/a	College	Eimer1996	Essex	Essex_participant32
+sub-EimB0065	homo sapiens	19	f	r	11:00	n/a	College	Eimer1996	Essex	Essex_participant33
+sub-EimB0066	homo sapiens	25	m	r	13:30	n/a	Undergraduate	Eimer1996	Essex	Essex_participant34
+sub-EimB0067	homo sapiens	24	m	r	11:00	n/a	Master	Eimer1996	Essex	Essex_participant36
+sub-EimB0068	homo sapiens	22	f	r	14:00	n/a	Undergraduate	Eimer1996	Essex	Essex_participant37
+sub-EimB0069	homo sapiens	21	f	r	15:00	n/a	Master	Eimer1996	Essex	Essex_participant38
+sub-EimB0070	homo sapiens	23	m	r	14:00	n/a	Master	Eimer1996	Essex	Essex_participant39
+sub-EimB0071	homo sapiens	21	f	r	n/a	14.0	Bachelor’S Degree 	Eimer1996	GenevaKerzel	GenevaKerzel_participant01
+sub-EimB0072	homo sapiens	22	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant02
+sub-EimB0073	homo sapiens	22	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant03
+sub-EimB0074	homo sapiens	20	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant04
+sub-EimB0075	homo sapiens	24	m	r	n/a	18.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant05
+sub-EimB0076	homo sapiens	33	m	r	n/a	17.0	Bachelor’S Degree	Eimer1996	GenevaKerzel	GenevaKerzel_participant06
+sub-EimB0077	homo sapiens	18	f	l	n/a	15.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant07
+sub-EimB0078	homo sapiens	20	f	r	n/a	16.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant08
+sub-EimB0079	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant09
+sub-EimB0080	homo sapiens	23	f	r	n/a	18.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant10
+sub-EimB0081	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant11
+sub-EimB0082	homo sapiens	19	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant12
+sub-EimB0083	homo sapiens	23	f	r	n/a	17.0	Master'S Degree	Eimer1996	GenevaKerzel	GenevaKerzel_participant13
+sub-EimB0084	homo sapiens	22	f	r	n/a	12.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant14
+sub-EimB0085	homo sapiens	18	f	r	n/a	12.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant15
+sub-EimB0086	homo sapiens	22	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant16
+sub-EimB0087	homo sapiens	20	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant17
+sub-EimB0088	homo sapiens	19	f	r	n/a	12.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant18
+sub-EimB0089	homo sapiens	20	f	r	n/a	11.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant19
+sub-EimB0090	homo sapiens	20	f	r	n/a	12.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant20
+sub-EimB0091	homo sapiens	19	f	l	n/a	12.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant21
+sub-EimB0092	homo sapiens	18	f	r	n/a	12.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant22
+sub-EimB0093	homo sapiens	20	f	r	n/a	16.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant23
+sub-EimB0094	homo sapiens	18	f	l	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant24
+sub-EimB0095	homo sapiens	18	f	r	n/a	12.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant25
+sub-EimB0096	homo sapiens	20	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant26
+sub-EimB0097	homo sapiens	22	f	r	n/a	18.0	Bachelor’S Degree	Eimer1996	GenevaKerzel	GenevaKerzel_participant27
+sub-EimB0098	homo sapiens	21	m	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant28
+sub-EimB0099	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant29
+sub-EimB0100	homo sapiens	21	f	r	n/a	17.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant30
+sub-EimB0101	homo sapiens	20	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant31
+sub-EimB0102	homo sapiens	22	f	r	n/a	17.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant32
+sub-EimB0103	homo sapiens	21	m	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant33
+sub-EimB0104	homo sapiens	21	f	r	n/a	14.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant34
+sub-EimB0105	homo sapiens	19	m	r	n/a	15.0	High School Diploma	Eimer1996	GenevaKerzel	GenevaKerzel_participant35
+sub-EimB0106	homo sapiens	n/a	m	r	n/a	17.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant01
+sub-EimB0107	homo sapiens	23	f	r	n/a	19.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant02
+sub-EimB0108	homo sapiens	22	m	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant03
+sub-EimB0109	homo sapiens	22	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant04
+sub-EimB0110	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	GenevaKliegel	GenevaKliegel_participant05
+sub-EimB0111	homo sapiens	29	f	r	n/a	7.0	Master	Eimer1996	GenevaKliegel	GenevaKliegel_participant06
+sub-EimB0112	homo sapiens	31	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant07
+sub-EimB0113	homo sapiens	42	f	r	n/a	14.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant08
+sub-EimB0114	homo sapiens	22	f	r	n/a	18.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant09
+sub-EimB0115	homo sapiens	23	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant10
+sub-EimB0116	homo sapiens	44	f	r	n/a	12.0	Master	Eimer1996	GenevaKliegel	GenevaKliegel_participant11
+sub-EimB0117	homo sapiens	20	f	r	n/a	17.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant12
+sub-EimB0118	homo sapiens	26	m	r	n/a	16.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant13
+sub-EimB0119	homo sapiens	20	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant14
+sub-EimB0120	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	GenevaKliegel	GenevaKliegel_participant15
+sub-EimB0121	homo sapiens	21	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant16
+sub-EimB0122	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	GenevaKliegel	GenevaKliegel_participant17
+sub-EimB0123	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	GenevaKliegel	GenevaKliegel_participant18
+sub-EimB0124	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	GenevaKliegel	GenevaKliegel_participant19
+sub-EimB0125	homo sapiens	31	m	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant20
+sub-EimB0126	homo sapiens	20	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant21
+sub-EimB0127	homo sapiens	21	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant22
+sub-EimB0128	homo sapiens	24	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant23
+sub-EimB0129	homo sapiens	32	f	r	n/a	7.0	Master	Eimer1996	GenevaKliegel	GenevaKliegel_participant24
+sub-EimB0130	homo sapiens	n/a	n/a	n/a	n/a	n/a	n/a	Eimer1996	GenevaKliegel	GenevaKliegel_participant25
+sub-EimB0131	homo sapiens	21	f	r	n/a	18.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant26
+sub-EimB0132	homo sapiens	20	f	r	n/a	15.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant27
+sub-EimB0133	homo sapiens	32	f	r	n/a	16.0	Bachelor	Eimer1996	GenevaKliegel	GenevaKliegel_participant28
+sub-EimB0134	homo sapiens	24	f	r	n/a	12.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant29
+sub-EimB0135	homo sapiens	24	f	r	n/a	10.0	Highschool Diploma	Eimer1996	GenevaKliegel	GenevaKliegel_participant30
+sub-EimB0136	homo sapiens	19	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant01
+sub-EimB0137	homo sapiens	19	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant02
+sub-EimB0138	homo sapiens	21	f	l	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant03
+sub-EimB0139	homo sapiens	20	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant04
+sub-EimB0140	homo sapiens	20	m	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant05
+sub-EimB0141	homo sapiens	26	m	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant06
+sub-EimB0142	homo sapiens	20	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant08
+sub-EimB0143	homo sapiens	18	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant09
+sub-EimB0144	homo sapiens	20	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant11
+sub-EimB0145	homo sapiens	20	f	l	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant12
+sub-EimB0146	homo sapiens	20	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant13
+sub-EimB0147	homo sapiens	20	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant14
+sub-EimB0148	homo sapiens	19	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant15
+sub-EimB0149	homo sapiens	20	f	l	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant16
+sub-EimB0150	homo sapiens	18	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant17
+sub-EimB0151	homo sapiens	20	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant18
+sub-EimB0152	homo sapiens	20	f	l	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant19
+sub-EimB0153	homo sapiens	20	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant20
+sub-EimB0154	homo sapiens	19	f	r	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant21
+sub-EimB0155	homo sapiens	20	f	l	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant22
+sub-EimB0156	homo sapiens	20	m	l	n/a	n/a	Current Undergrad	Eimer1996	Gent	Gent_participant23
+sub-EimB0157	homo sapiens	33	f	r	n/a	n/a	Msc Grad	Eimer1996	Gent	Gent_participant24
+sub-EimB0158	homo sapiens	31	f	r	n/a	n/a	Phd Grad	Eimer1996	Gent	Gent_participant25
+sub-EimB0159	homo sapiens	21	f	r	n/a	n/a	Bsc Grad (Current Msc Student)	Eimer1996	Gent	Gent_participant26
+sub-EimB0160	homo sapiens	34	f	r	n/a	n/a	Phd Grad	Eimer1996	Gent	Gent_participant27
+sub-EimB0161	homo sapiens	21	m	r	n/a	n/a	Bsc Grad (Current Msc Student)	Eimer1996	Gent	Gent_participant28
+sub-EimB0162	homo sapiens	25	m	r	n/a	n/a	Msc Grad (Current Phd Student)	Eimer1996	Gent	Gent_participant29
+sub-EimB0163	homo sapiens	21	m	r	n/a	n/a	Bsc Grad (Current Msc Student)	Eimer1996	Gent	Gent_participant30
+sub-EimB0164	homo sapiens	33	m	r	n/a	n/a	Phd Grad	Eimer1996	Gent	Gent_participant31
+sub-EimB0165	homo sapiens	20	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant01
+sub-EimB0166	homo sapiens	20	f	r	n/a	15.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant02
+sub-EimB0167	homo sapiens	21	f	r	n/a	14.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant03
+sub-EimB0168	homo sapiens	26	f	r	n/a	16.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant04
+sub-EimB0169	homo sapiens	20	f	r	n/a	15.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant05
+sub-EimB0170	homo sapiens	21	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant06
+sub-EimB0171	homo sapiens	20	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant07
+sub-EimB0172	homo sapiens	20	f	r	n/a	12.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant08
+sub-EimB0173	homo sapiens	21	f	r	n/a	15.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant09
+sub-EimB0174	homo sapiens	19	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant10
+sub-EimB0175	homo sapiens	25	m	r	n/a	-99.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant11
+sub-EimB0176	homo sapiens	20	f	r	n/a	14.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant12
+sub-EimB0177	homo sapiens	19	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant13
+sub-EimB0178	homo sapiens	31	m	r	n/a	20.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant14
+sub-EimB0179	homo sapiens	22	f	a	n/a	14.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant15
+sub-EimB0180	homo sapiens	20	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant16
+sub-EimB0181	homo sapiens	20	f	r	n/a	12.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant17
+sub-EimB0182	homo sapiens	20	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant18
+sub-EimB0183	homo sapiens	22	m	r	n/a	15.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant19
+sub-EimB0184	homo sapiens	-99	f	a	n/a	16.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant20
+sub-EimB0185	homo sapiens	26	m	r	n/a	-99.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant21
+sub-EimB0186	homo sapiens	27	f	r	n/a	16.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant22
+sub-EimB0187	homo sapiens	34	m	r	n/a	18.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant23
+sub-EimB0188	homo sapiens	24	f	r	n/a	12.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant24
+sub-EimB0189	homo sapiens	22	f	r	n/a	16.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant25
+sub-EimB0190	homo sapiens	20	f	l	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant26
+sub-EimB0191	homo sapiens	27	m	r	n/a	20.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant27
+sub-EimB0192	homo sapiens	20	f	r	n/a	14.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant28
+sub-EimB0193	homo sapiens	22	f	r	n/a	15.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant29
+sub-EimB0194	homo sapiens	22	f	r	n/a	13.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant30
+sub-EimB0195	homo sapiens	23	m	r	n/a	12.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant31
+sub-EimB0196	homo sapiens	26	m	r	n/a	19.0	n/a	Eimer1996	Hildesheim	Hildesheim_participant999
+sub-EimB0197	homo sapiens	24	f	l	n/a	18.0	Bachelor'S Degree	Eimer1996	ItierLab	ItierLab_participant01
+sub-EimB0198	homo sapiens	21	f	r	n/a	18.0	Bachelor'S Degree	Eimer1996	ItierLab	ItierLab_participant02
+sub-EimB0199	homo sapiens	24	m	r	n/a	18.0	Bachelor'S Degree	Eimer1996	ItierLab	ItierLab_participant03
+sub-EimB0200	homo sapiens	19	m	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant04
+sub-EimB0201	homo sapiens	18	f	r	n/a	12.0	High School	Eimer1996	ItierLab	ItierLab_participant05
+sub-EimB0202	homo sapiens	20	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant06
+sub-EimB0203	homo sapiens	22	f	r	n/a	16.0	High School	Eimer1996	ItierLab	ItierLab_participant07
+sub-EimB0204	homo sapiens	19	f	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant08
+sub-EimB0205	homo sapiens	22	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant09
+sub-EimB0206	homo sapiens	19	f	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant10
+sub-EimB0207	homo sapiens	18	f	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant11
+sub-EimB0208	homo sapiens	18	m	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant12
+sub-EimB0209	homo sapiens	19	f	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant13
+sub-EimB0210	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant14
+sub-EimB0211	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant15
+sub-EimB0212	homo sapiens	18	m	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant16
+sub-EimB0213	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant17
+sub-EimB0214	homo sapiens	20	m	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant18
+sub-EimB0215	homo sapiens	20	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant19
+sub-EimB0216	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant20
+sub-EimB0217	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant21
+sub-EimB0218	homo sapiens	24	f	r	n/a	17.0	High School	Eimer1996	ItierLab	ItierLab_participant22
+sub-EimB0219	homo sapiens	20	f	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant23
+sub-EimB0220	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant24
+sub-EimB0221	homo sapiens	20	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant25
+sub-EimB0222	homo sapiens	19	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant26
+sub-EimB0223	homo sapiens	19	f	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant27
+sub-EimB0224	homo sapiens	21	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant28
+sub-EimB0225	homo sapiens	22	m	l	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant29
+sub-EimB0226	homo sapiens	21	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant30
+sub-EimB0227	homo sapiens	19	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant31
+sub-EimB0228	homo sapiens	21	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant32
+sub-EimB0229	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant33
+sub-EimB0230	homo sapiens	19	m	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant34
+sub-EimB0231	homo sapiens	19	m	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant35
+sub-EimB0232	homo sapiens	23	m	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant36
+sub-EimB0233	homo sapiens	18	f	a	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant37
+sub-EimB0234	homo sapiens	20	f	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant38
+sub-EimB0235	homo sapiens	18	f	r	n/a	11.0	High School	Eimer1996	ItierLab	ItierLab_participant39
+sub-EimB0236	homo sapiens	19	m	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant40
+sub-EimB0237	homo sapiens	19	f	a	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant41
+sub-EimB0238	homo sapiens	19	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant42
+sub-EimB0239	homo sapiens	19	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant43
+sub-EimB0240	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant44
+sub-EimB0241	homo sapiens	18	m	l	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant45
+sub-EimB0242	homo sapiens	19	m	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant46
+sub-EimB0243	homo sapiens	19	m	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant47
+sub-EimB0244	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant48
+sub-EimB0245	homo sapiens	20	f	r	n/a	15.0	High School	Eimer1996	ItierLab	ItierLab_participant49
+sub-EimB0246	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant50
+sub-EimB0247	homo sapiens	18	m	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant51
+sub-EimB0248	homo sapiens	20	m	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant52
+sub-EimB0249	homo sapiens	21	f	l	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant53
+sub-EimB0250	homo sapiens	19	m	r	n/a	14.0	High School	Eimer1996	ItierLab	ItierLab_participant54
+sub-EimB0251	homo sapiens	19	f	r	n/a	12.0	High School	Eimer1996	ItierLab	ItierLab_participant55
+sub-EimB0252	homo sapiens	19	m	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant56
+sub-EimB0253	homo sapiens	18	m	l	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant57
+sub-EimB0254	homo sapiens	21	f	r	n/a	16.0	High School	Eimer1996	ItierLab	ItierLab_participant58
+sub-EimB0255	homo sapiens	20	m	r	n/a	11.0	High School	Eimer1996	ItierLab	ItierLab_participant59
+sub-EimB0256	homo sapiens	19	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant60
+sub-EimB0257	homo sapiens	18	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant61
+sub-EimB0258	homo sapiens	19	f	r	n/a	13.0	High School	Eimer1996	ItierLab	ItierLab_participant62
+sub-EimB0259	homo sapiens	24	f	r	n/a	18.0	Undergraduate	Eimer1996	KHas	KHas_participant01
+sub-EimB0260	homo sapiens	24	f	l	n/a	19.0	Undergraduate	Eimer1996	KHas	KHas_participant03
+sub-EimB0261	homo sapiens	24	m	r	n/a	20.0	Undergraduate	Eimer1996	KHas	KHas_participant04
+sub-EimB0262	homo sapiens	25	f	r	n/a	19.0	Undergraduate	Eimer1996	KHas	KHas_participant05
+sub-EimB0263	homo sapiens	22	f	r	n/a	17.0	Highschool	Eimer1996	KHas	KHas_participant06
+sub-EimB0264	homo sapiens	22	m	r	n/a	21.0	Highschool	Eimer1996	KHas	KHas_participant08
+sub-EimB0265	homo sapiens	23	m	r	n/a	18.0	Highschool	Eimer1996	KHas	KHas_participant09
+sub-EimB0266	homo sapiens	23	f	r	n/a	19.0	Highschool	Eimer1996	KHas	KHas_participant10
+sub-EimB0267	homo sapiens	23	f	r	n/a	21.0	Undergraduate	Eimer1996	KHas	KHas_participant11
+sub-EimB0268	homo sapiens	22	f	r	n/a	16.0	Highschool	Eimer1996	KHas	KHas_participant12
+sub-EimB0269	homo sapiens	23	f	r	n/a	18.0	Undergraduate	Eimer1996	KHas	KHas_participant13
+sub-EimB0270	homo sapiens	22	f	l	n/a	17.0	Highschool	Eimer1996	KHas	KHas_participant14
+sub-EimB0271	homo sapiens	22	f	r	n/a	15.0	Highschool	Eimer1996	KHas	KHas_participant15
+sub-EimB0272	homo sapiens	22	f	r	n/a	21.0	Highschool	Eimer1996	KHas	KHas_participant16
+sub-EimB0273	homo sapiens	32	f	l	n/a	14.0	Undergraduate	Eimer1996	KHas	KHas_participant17
+sub-EimB0274	homo sapiens	19	f	r	n/a	14.0	Highschool	Eimer1996	KHas	KHas_participant18
+sub-EimB0275	homo sapiens	21	f	r	n/a	14.0	Highschool	Eimer1996	KHas	KHas_participant19
+sub-EimB0276	homo sapiens	24	f	r	n/a	18.0	Undergraduate	Eimer1996	KHas	KHas_participant20
+sub-EimB0277	homo sapiens	23	f	r	n/a	17.0	Highschool	Eimer1996	KHas	KHas_participant21
+sub-EimB0278	homo sapiens	20	f	r	n/a	14.0	Highschool	Eimer1996	KHas	KHas_participant22
+sub-EimB0279	homo sapiens	21	m	r	n/a	16.0	Highschool	Eimer1996	KHas	KHas_participant23
+sub-EimB0280	homo sapiens	23	m	r	n/a	22.0	Undergraduate	Eimer1996	KHas	KHas_participant24
+sub-EimB0281	homo sapiens	22	m	r	n/a	16.0	Undergraduate	Eimer1996	KHas	KHas_participant25
+sub-EimB0282	homo sapiens	26	f	r	n/a	20.0	Undergraduate	Eimer1996	KHas	KHas_participant26
+sub-EimB0283	homo sapiens	28	m	r	n/a	23.0	Highschool	Eimer1996	KHas	KHas_participant27
+sub-EimB0284	homo sapiens	34	f	r	n/a	18.0	Undergraduate	Eimer1996	KHas	KHas_participant28
+sub-EimB0285	homo sapiens	25	f	r	n/a	15.0	Highschool	Eimer1996	KHas	KHas_participant29
+sub-EimB0286	homo sapiens	27	f	r	n/a	19.0	Undergraduate	Eimer1996	KHas	KHas_participant30
+sub-EimB0287	homo sapiens	19	f	l	n/a	13.0	Highschool	Eimer1996	KHas	KHas_participant31
+sub-EimB0288	homo sapiens	23	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant01
+sub-EimB0289	homo sapiens	23	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant02
+sub-EimB0290	homo sapiens	20	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant03
+sub-EimB0291	homo sapiens	23	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant04
+sub-EimB0292	homo sapiens	20	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant05
+sub-EimB0293	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant06
+sub-EimB0294	homo sapiens	24	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant07
+sub-EimB0295	homo sapiens	22	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant08
+sub-EimB0296	homo sapiens	21	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant09
+sub-EimB0297	homo sapiens	21	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant10
+sub-EimB0298	homo sapiens	23	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant11
+sub-EimB0299	homo sapiens	22	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant12
+sub-EimB0300	homo sapiens	22	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant13
+sub-EimB0301	homo sapiens	22	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant14
+sub-EimB0302	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant15
+sub-EimB0303	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant16
+sub-EimB0304	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant17
+sub-EimB0305	homo sapiens	22	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant18
+sub-EimB0306	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant19
+sub-EimB0307	homo sapiens	22	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant20
+sub-EimB0308	homo sapiens	23	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant21
+sub-EimB0309	homo sapiens	23	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant22
+sub-EimB0310	homo sapiens	22	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant23
+sub-EimB0311	homo sapiens	21	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant24
+sub-EimB0312	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant25
+sub-EimB0313	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant26
+sub-EimB0314	homo sapiens	25	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant27
+sub-EimB0315	homo sapiens	25	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant28
+sub-EimB0316	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant29
+sub-EimB0317	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant30
+sub-EimB0318	homo sapiens	21	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant31
+sub-EimB0319	homo sapiens	25	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant32
+sub-EimB0320	homo sapiens	23	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant33
+sub-EimB0321	homo sapiens	21	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant34
+sub-EimB0322	homo sapiens	24	f	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant35
+sub-EimB0323	homo sapiens	24	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant36
+sub-EimB0324	homo sapiens	20	m	n/a	n/a	n/a	University Student	Eimer1996	Krakow	Krakow_participant37
+sub-EimB0325	homo sapiens	21	m	l	n/a	15.0	High School Diploma	Eimer1996	LSU	LSU_participant01
+sub-EimB0326	homo sapiens	20	f	r	n/a	16.0	High School Diploma	Eimer1996	LSU	LSU_participant02
+sub-EimB0327	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant03
+sub-EimB0328	homo sapiens	18	m	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant04
+sub-EimB0329	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant05
+sub-EimB0330	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant06
+sub-EimB0331	homo sapiens	20	f	r	n/a	16.0	High School Diploma	Eimer1996	LSU	LSU_participant07
+sub-EimB0332	homo sapiens	21	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant08
+sub-EimB0333	homo sapiens	18	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant09
+sub-EimB0334	homo sapiens	20	f	r	n/a	16.0	High School Diploma	Eimer1996	LSU	LSU_participant10
+sub-EimB0335	homo sapiens	21	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant11
+sub-EimB0336	homo sapiens	18	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant12
+sub-EimB0337	homo sapiens	20	f	r	n/a	15.0	High School Diploma	Eimer1996	LSU	LSU_participant13
+sub-EimB0338	homo sapiens	22	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant14
+sub-EimB0339	homo sapiens	18	f	r	n/a	16.0	High School Diploma	Eimer1996	LSU	LSU_participant15
+sub-EimB0340	homo sapiens	19	f	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant16
+sub-EimB0341	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant17
+sub-EimB0342	homo sapiens	19	m	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant18
+sub-EimB0343	homo sapiens	18	f	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant19
+sub-EimB0344	homo sapiens	21	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant20
+sub-EimB0345	homo sapiens	19	m	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant21
+sub-EimB0346	homo sapiens	18	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant22
+sub-EimB0347	homo sapiens	19	m	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant23
+sub-EimB0348	homo sapiens	18	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant24
+sub-EimB0349	homo sapiens	19	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant25
+sub-EimB0350	homo sapiens	18	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant26
+sub-EimB0351	homo sapiens	21	m	r	n/a	15.0	High School Diploma	Eimer1996	LSU	LSU_participant27
+sub-EimB0352	homo sapiens	22	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant28
+sub-EimB0353	homo sapiens	18	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant29
+sub-EimB0354	homo sapiens	18	f	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant30
+sub-EimB0355	homo sapiens	21	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant31
+sub-EimB0356	homo sapiens	18	m	r	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant32
+sub-EimB0357	homo sapiens	21	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant33
+sub-EimB0358	homo sapiens	19	f	r	n/a	16.0	High School Diploma	Eimer1996	LSU	LSU_participant34
+sub-EimB0359	homo sapiens	18	f	l	n/a	13.0	High School Diploma	Eimer1996	LSU	LSU_participant35
+sub-EimB0360	homo sapiens	21	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant36
+sub-EimB0361	homo sapiens	25	m	r	n/a	19.0	Undergraduate Diploma	Eimer1996	LSU	LSU_participant37
+sub-EimB0362	homo sapiens	19	m	r	n/a	14.0	High School Diploma	Eimer1996	LSU	LSU_participant38
+sub-EimB0363	homo sapiens	22	f	r	n/a	17.0	High School Diploma	Eimer1996	LSU	LSU_participant39
+sub-EimB0364	homo sapiens	27	f	r	n/a	16.0	Master	Eimer1996	LSU	LSU_participant40
+sub-EimB0365	homo sapiens	22	f	l	n/a	16.0	High School Diploma	Eimer1996	LSU	LSU_participant41
+sub-EimB0366	homo sapiens	27	m	r	n/a	21.0	Master	Eimer1996	LSU	LSU_participant42
+sub-EimB0367	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant00
+sub-EimB0368	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant01
+sub-EimB0369	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant02
+sub-EimB0370	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant03
+sub-EimB0371	homo sapiens	n/a	n/a	l	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant04
+sub-EimB0372	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant05
+sub-EimB0373	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant06
+sub-EimB0374	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant07
+sub-EimB0375	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant08
+sub-EimB0376	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant09
+sub-EimB0377	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant10
+sub-EimB0378	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant11
+sub-EimB0379	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant12
+sub-EimB0380	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant13
+sub-EimB0381	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant14
+sub-EimB0382	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant15
+sub-EimB0383	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant16
+sub-EimB0384	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant17
+sub-EimB0385	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant18
+sub-EimB0386	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant19
+sub-EimB0387	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant20
+sub-EimB0388	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant21
+sub-EimB0389	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant22
+sub-EimB0390	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant23
+sub-EimB0391	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant24
+sub-EimB0392	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant25
+sub-EimB0393	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant26
+sub-EimB0394	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant27
+sub-EimB0395	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant28
+sub-EimB0396	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant29
+sub-EimB0397	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant30
+sub-EimB0398	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant31
+sub-EimB0399	homo sapiens	n/a	n/a	r	n/a	n/a	n/a	Eimer1996	Magdeburg	Magdeburg_participant32
+sub-EimB0400	homo sapiens	23	f	l	n/a	n/a	Terciary Education	Eimer1996	Malaga	Malaga_participant01
+sub-EimB0401	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant02
+sub-EimB0402	homo sapiens	19	m	l	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant03
+sub-EimB0403	homo sapiens	21	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant04
+sub-EimB0404	homo sapiens	21	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant05
+sub-EimB0405	homo sapiens	24	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant06
+sub-EimB0406	homo sapiens	19	f	l	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant07
+sub-EimB0407	homo sapiens	19	m	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant08
+sub-EimB0408	homo sapiens	29	m	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant09
+sub-EimB0409	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant10
+sub-EimB0410	homo sapiens	20	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant11
+sub-EimB0411	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant12
+sub-EimB0412	homo sapiens	21	m	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant13
+sub-EimB0413	homo sapiens	21	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant14
+sub-EimB0414	homo sapiens	21	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant15
+sub-EimB0415	homo sapiens	19	f	l	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant16
+sub-EimB0416	homo sapiens	22	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant17
+sub-EimB0417	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant18
+sub-EimB0418	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant19
+sub-EimB0419	homo sapiens	20	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant20
+sub-EimB0420	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant21
+sub-EimB0421	homo sapiens	20	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant22
+sub-EimB0422	homo sapiens	20	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant23
+sub-EimB0423	homo sapiens	20	m	l	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant24
+sub-EimB0424	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant25
+sub-EimB0425	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant26
+sub-EimB0426	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant28
+sub-EimB0427	homo sapiens	20	f	l	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant29
+sub-EimB0428	homo sapiens	20	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant30
+sub-EimB0429	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant31
+sub-EimB0430	homo sapiens	24	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant32
+sub-EimB0431	homo sapiens	20	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant33
+sub-EimB0432	homo sapiens	20	m	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant34
+sub-EimB0433	homo sapiens	20	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant35
+sub-EimB0434	homo sapiens	24	f	r	n/a	n/a	Master Student	Eimer1996	Malaga	Malaga_participant36
+sub-EimB0435	homo sapiens	19	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant37
+sub-EimB0436	homo sapiens	29	f	r	n/a	n/a	Master Student	Eimer1996	Malaga	Malaga_participant38
+sub-EimB0437	homo sapiens	26	f	r	n/a	n/a	University Student	Eimer1996	Malaga	Malaga_participant39
+sub-EimB0438	homo sapiens	27	m	r	n/a	13.0	Abitur	Eimer1996	Munich	Munich_participant01
+sub-EimB0439	homo sapiens	32	f	r	n/a	17.0	Master	Eimer1996	Munich	Munich_participant02
+sub-EimB0440	homo sapiens	26	f	r	n/a	19.0	Bachelor	Eimer1996	Munich	Munich_participant03
+sub-EimB0441	homo sapiens	34	m	r	n/a	19.0	Master	Eimer1996	Munich	Munich_participant04
+sub-EimB0442	homo sapiens	25	f	r	n/a	19.0	Master	Eimer1996	Munich	Munich_participant05
+sub-EimB0443	homo sapiens	20	f	r	n/a	14.0	Abitur	Eimer1996	Munich	Munich_participant06
+sub-EimB0444	homo sapiens	31	f	r	n/a	17.0	Bachelor	Eimer1996	Munich	Munich_participant07
+sub-EimB0445	homo sapiens	30	m	r	n/a	20.0	Master	Eimer1996	Munich	Munich_participant08
+sub-EimB0446	homo sapiens	23	m	r	n/a	16.0	Bachelor	Eimer1996	Munich	Munich_participant09
+sub-EimB0447	homo sapiens	41	m	r	n/a	23.0	Bachelor	Eimer1996	Munich	Munich_participant10
+sub-EimB0448	homo sapiens	28	m	r	n/a	18.0	Bachelor	Eimer1996	Munich	Munich_participant11
+sub-EimB0449	homo sapiens	24	f	r	n/a	17.0	Bachelor	Eimer1996	Munich	Munich_participant12
+sub-EimB0450	homo sapiens	23	f	r	n/a	17.0	Bachelor	Eimer1996	Munich	Munich_participant13
+sub-EimB0451	homo sapiens	34	f	r	n/a	16.0	Bachelor	Eimer1996	Munich	Munich_participant14
+sub-EimB0452	homo sapiens	29	m	r	n/a	19.0	Master	Eimer1996	Munich	Munich_participant15
+sub-EimB0453	homo sapiens	35	f	r	n/a	21.0	Magister	Eimer1996	Munich	Munich_participant16
+sub-EimB0454	homo sapiens	30	m	r	n/a	19.0	Master	Eimer1996	Munich	Munich_participant17
+sub-EimB0455	homo sapiens	24	f	r	n/a	18.0	Staatsexamen	Eimer1996	Munich	Munich_participant18
+sub-EimB0456	homo sapiens	25	f	r	n/a	19.0	Master	Eimer1996	Munich	Munich_participant19
+sub-EimB0457	homo sapiens	32	f	r	n/a	20.0	Staatsexamen	Eimer1996	Munich	Munich_participant20
+sub-EimB0458	homo sapiens	24	f	r	n/a	19.0	Bachelor	Eimer1996	Munich	Munich_participant21
+sub-EimB0459	homo sapiens	19	f	r	n/a	13.0	High School	Eimer1996	Munich	Munich_participant22
+sub-EimB0460	homo sapiens	23	f	r	n/a	16.0	Bachelor	Eimer1996	Munich	Munich_participant23
+sub-EimB0461	homo sapiens	27	f	r	n/a	22.0	Bachelor	Eimer1996	Munich	Munich_participant24
+sub-EimB0462	homo sapiens	25	f	r	n/a	18.0	Bachelor	Eimer1996	Munich	Munich_participant25
+sub-EimB0463	homo sapiens	32	m	r	n/a	18.0	Bachelor	Eimer1996	Munich	Munich_participant26
+sub-EimB0464	homo sapiens	22	f	r	n/a	14.0	Abitur	Eimer1996	Munich	Munich_participant27
+sub-EimB0465	homo sapiens	27	m	r	n/a	18.0	Master	Eimer1996	Munich	Munich_participant28
+sub-EimB0466	homo sapiens	27	m	r	n/a	17.0	Bachelor	Eimer1996	Munich	Munich_participant29
+sub-EimB0467	homo sapiens	24	f	r	n/a	16.0	Bachelor	Eimer1996	Munich	Munich_participant30
+sub-EimB0468	homo sapiens	24	f	r	n/a	18.0	Bachelor	Eimer1996	Munich	Munich_participant31
+sub-EimB0469	homo sapiens	21	f	r	n/a	12.0	High School	Eimer1996	Munich	Munich_participant32
+sub-EimB0470	homo sapiens	30	f	r	n/a	16.0	Abitur	Eimer1996	Munich	Munich_participant33
+sub-EimB0471	homo sapiens	21	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant01
+sub-EimB0472	homo sapiens	28	f	r	n/a	n/a	Bachelor'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant02
+sub-EimB0473	homo sapiens	20	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant03
+sub-EimB0474	homo sapiens	22	f	r	n/a	n/a	Bachelor'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant04
+sub-EimB0475	homo sapiens	21	m	a	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant05
+sub-EimB0476	homo sapiens	22	f	r	n/a	n/a	Bachelor'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant06
+sub-EimB0477	homo sapiens	22	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant07
+sub-EimB0478	homo sapiens	26	m	r	n/a	n/a	Master'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant08
+sub-EimB0479	homo sapiens	20	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant09
+sub-EimB0480	homo sapiens	23	f	r	n/a	n/a	Master'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant10
+sub-EimB0481	homo sapiens	21	f	a	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant11
+sub-EimB0482	homo sapiens	18	m	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant12
+sub-EimB0483	homo sapiens	21	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant13
+sub-EimB0484	homo sapiens	23	m	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant14
+sub-EimB0485	homo sapiens	21	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant15
+sub-EimB0486	homo sapiens	21	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant16
+sub-EimB0487	homo sapiens	20	f	l	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant17
+sub-EimB0488	homo sapiens	21	f	a	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant18
+sub-EimB0489	homo sapiens	19	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant19
+sub-EimB0490	homo sapiens	18	m	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant20
+sub-EimB0491	homo sapiens	18	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant21
+sub-EimB0492	homo sapiens	20	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant22
+sub-EimB0493	homo sapiens	21	f	a	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant23
+sub-EimB0494	homo sapiens	23	m	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant24
+sub-EimB0495	homo sapiens	18	m	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant25
+sub-EimB0496	homo sapiens	25	f	r	n/a	n/a	Master'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant26
+sub-EimB0497	homo sapiens	21	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant27
+sub-EimB0498	homo sapiens	30	f	r	n/a	n/a	Master'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant28
+sub-EimB0499	homo sapiens	35	f	r	n/a	n/a	Doctoral Degre	Eimer1996	NCC_UGR	NCC_UGR_participant29
+sub-EimB0500	homo sapiens	25	f	r	n/a	n/a	Master'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant30
+sub-EimB0501	homo sapiens	20	m	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant31
+sub-EimB0502	homo sapiens	23	f	r	n/a	n/a	Master'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant32
+sub-EimB0503	homo sapiens	26	m	r	n/a	n/a	Bachelor'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant33
+sub-EimB0504	homo sapiens	26	f	l	n/a	n/a	Bachelor'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant34
+sub-EimB0505	homo sapiens	18	m	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant35
+sub-EimB0506	homo sapiens	20	f	r	n/a	n/a	Bachelor'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant36
+sub-EimB0507	homo sapiens	26	f	r	n/a	n/a	Master'S Degree	Eimer1996	NCC_UGR	NCC_UGR_participant37
+sub-EimB0508	homo sapiens	22	f	r	n/a	n/a	High School	Eimer1996	NCC_UGR	NCC_UGR_participant38
+sub-EimB0509	homo sapiens	20	m	r	n/a	12.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant02
+sub-EimB0510	homo sapiens	21	f	r	n/a	14.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant03
+sub-EimB0511	homo sapiens	22	f	r	n/a	14.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant04
+sub-EimB0512	homo sapiens	24	f	r	n/a	14.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant05
+sub-EimB0513	homo sapiens	20	f	r	n/a	14.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant06
+sub-EimB0514	homo sapiens	20	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant07
+sub-EimB0515	homo sapiens	34	m	r	n/a	19.0	Bachelor'S Degree	Eimer1996	Neuruppin	Neuruppin_participant08
+sub-EimB0516	homo sapiens	21	f	r	n/a	14.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant09
+sub-EimB0517	homo sapiens	21	m	r	n/a	15.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant10
+sub-EimB0518	homo sapiens	21	m	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant11
+sub-EimB0519	homo sapiens	24	f	r	n/a	15.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant12
+sub-EimB0520	homo sapiens	21	f	l	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant13
+sub-EimB0521	homo sapiens	21	f	l	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant14
+sub-EimB0522	homo sapiens	19	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant15
+sub-EimB0523	homo sapiens	20	m	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant16
+sub-EimB0524	homo sapiens	26	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant17
+sub-EimB0525	homo sapiens	26	f	r	n/a	18.0	Bachelor'S Degree	Eimer1996	Neuruppin	Neuruppin_participant18
+sub-EimB0526	homo sapiens	39	f	r	n/a	20.0	Master'S Degree	Eimer1996	Neuruppin	Neuruppin_participant19
+sub-EimB0527	homo sapiens	20	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant20
+sub-EimB0528	homo sapiens	27	m	r	n/a	19.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant21
+sub-EimB0529	homo sapiens	21	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant22
+sub-EimB0530	homo sapiens	20	m	l	n/a	12.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant23
+sub-EimB0531	homo sapiens	21	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant24
+sub-EimB0532	homo sapiens	20	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant25
+sub-EimB0533	homo sapiens	22	f	r	n/a	15.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant26
+sub-EimB0534	homo sapiens	38	f	r	n/a	20.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant27
+sub-EimB0535	homo sapiens	22	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant28
+sub-EimB0536	homo sapiens	20	f	r	n/a	13.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant29
+sub-EimB0537	homo sapiens	26	f	r	n/a	18.0	A Levels	Eimer1996	Neuruppin	Neuruppin_participant30
+sub-EimB0538	homo sapiens	32	f	r	14:30	n/a	Phd	Eimer1996	ONERA	ONERA_participant01
+sub-EimB0539	homo sapiens	25	m	r	13:30	n/a	Master	Eimer1996	ONERA	ONERA_participant03
+sub-EimB0540	homo sapiens	25	f	r	10:00	n/a	Master	Eimer1996	ONERA	ONERA_participant04
+sub-EimB0541	homo sapiens	24	m	r	14:00	n/a	Master	Eimer1996	ONERA	ONERA_participant05
+sub-EimB0542	homo sapiens	31	f	r	10:00	n/a	Phd	Eimer1996	ONERA	ONERA_participant06
+sub-EimB0543	homo sapiens	28	f	r	13:30	n/a	Master	Eimer1996	ONERA	ONERA_participant07
+sub-EimB0544	homo sapiens	26	m	r	10:00	n/a	Master	Eimer1996	ONERA	ONERA_participant08
+sub-EimB0545	homo sapiens	45	m	l	10:00	n/a	Phd	Eimer1996	ONERA	ONERA_participant09
+sub-EimB0546	homo sapiens	32	f	r	14:00	n/a	Phd	Eimer1996	ONERA	ONERA_participant10
+sub-EimB0547	homo sapiens	35	m	r	14:30	n/a	Master	Eimer1996	ONERA	ONERA_participant11
+sub-EimB0548	homo sapiens	25	f	r	10:30	n/a	Master	Eimer1996	ONERA	ONERA_participant12
+sub-EimB0549	homo sapiens	35	f	r	14:30	n/a	Master	Eimer1996	ONERA	ONERA_participant13
+sub-EimB0550	homo sapiens	29	f	r	10:00	n/a	Bac	Eimer1996	ONERA	ONERA_participant14
+sub-EimB0551	homo sapiens	38	m	r	14:00	n/a	Bac	Eimer1996	ONERA	ONERA_participant15
+sub-EimB0552	homo sapiens	47	m	r	17:00	n/a	Bac	Eimer1996	ONERA	ONERA_participant16
+sub-EimB0553	homo sapiens	31	f	l	10:00	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant17
+sub-EimB0554	homo sapiens	40	f	r	14:00	n/a	Bac	Eimer1996	ONERA	ONERA_participant18
+sub-EimB0555	homo sapiens	48	m	r	10:00	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant19
+sub-EimB0556	homo sapiens	43	f	r	14:30	n/a	Bac	Eimer1996	ONERA	ONERA_participant20
+sub-EimB0557	homo sapiens	49	f	r	14:00	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant21
+sub-EimB0558	homo sapiens	45	f	r	14:30	n/a	Bac	Eimer1996	ONERA	ONERA_participant22
+sub-EimB0559	homo sapiens	20	m	r	15:00	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant23
+sub-EimB0560	homo sapiens	29	m	l	14:00	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant24
+sub-EimB0561	homo sapiens	26	f	r	10:00	n/a	Bac	Eimer1996	ONERA	ONERA_participant25
+sub-EimB0562	homo sapiens	26	f	r	14:30	n/a	Bac	Eimer1996	ONERA	ONERA_participant26
+sub-EimB0563	homo sapiens	19	f	r	10:00	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant27
+sub-EimB0564	homo sapiens	38	m	r	09:30	n/a	Master	Eimer1996	ONERA	ONERA_participant28
+sub-EimB0565	homo sapiens	30	f	r	13:30	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant29
+sub-EimB0566	homo sapiens	35	m	r	14:30	n/a	Bac	Eimer1996	ONERA	ONERA_participant30
+sub-EimB0567	homo sapiens	37	f	l	14:30	n/a	Bac	Eimer1996	ONERA	ONERA_participant31
+sub-EimB0568	homo sapiens	51	m	l	14:00	n/a	Bac	Eimer1996	ONERA	ONERA_participant32
+sub-EimB0569	homo sapiens	24	m	r	10:00	n/a	Master	Eimer1996	ONERA	ONERA_participant33
+sub-EimB0570	homo sapiens	21	m	r	09:30	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant34
+sub-EimB0571	homo sapiens	28	m	l	14:00	n/a	Master	Eimer1996	ONERA	ONERA_participant35
+sub-EimB0572	homo sapiens	29	f	r	14:30	n/a	Phd	Eimer1996	ONERA	ONERA_participant36
+sub-EimB0573	homo sapiens	23	m	r	14:30	n/a	Master	Eimer1996	ONERA	ONERA_participant37
+sub-EimB0574	homo sapiens	27	m	r	13:30	n/a	Master	Eimer1996	ONERA	ONERA_participant38
+sub-EimB0575	homo sapiens	28	m	r	14:00	n/a	Bachelor	Eimer1996	ONERA	ONERA_participant39
+sub-EimB0576	homo sapiens	23	f	r	10:00	15.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant01
+sub-EimB0577	homo sapiens	26	f	r	10:00	17.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant02
+sub-EimB0578	homo sapiens	22	f	r	10:00	15.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant03
+sub-EimB0579	homo sapiens	23	f	r	10:00	16.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant04
+sub-EimB0580	homo sapiens	27	m	l	10:00	17.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant05
+sub-EimB0581	homo sapiens	29	m	r	10:00	17.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant06
+sub-EimB0582	homo sapiens	29	f	r	10:00	19.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant07
+sub-EimB0583	homo sapiens	21	f	r	12:00	14.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant08
+sub-EimB0584	homo sapiens	26	m	r	12:00	18.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant09
+sub-EimB0585	homo sapiens	24	f	r	10:00	17.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant10
+sub-EimB0586	homo sapiens	28	f	r	12:00	22.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant11
+sub-EimB0587	homo sapiens	33	f	r	12:00	21.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant12
+sub-EimB0588	homo sapiens	18	f	r	10:00	12.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant13
+sub-EimB0589	homo sapiens	22	f	r	12:00	16.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant14
+sub-EimB0590	homo sapiens	25	f	r	12:00	15.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant15
+sub-EimB0591	homo sapiens	20	f	r	12:00	13.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant16
+sub-EimB0592	homo sapiens	25	m	r	10:00	17.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant17
+sub-EimB0593	homo sapiens	21	f	r	10:00	13.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant18
+sub-EimB0594	homo sapiens	25	f	r	12:00	17.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant19
+sub-EimB0595	homo sapiens	20	f	r	12:00	13.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant20
+sub-EimB0596	homo sapiens	29	m	r	12:00	21.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant21
+sub-EimB0597	homo sapiens	28	m	l	12:00	19.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant22
+sub-EimB0598	homo sapiens	20	m	r	12:00	13.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant23
+sub-EimB0599	homo sapiens	22	f	r	14:00	16.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant24
+sub-EimB0600	homo sapiens	29	m	r	10:00	20.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant25
+sub-EimB0601	homo sapiens	26	f	r	16:00	18.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant26
+sub-EimB0602	homo sapiens	26	f	r	12:00	18.0	Abitur 	Eimer1996	TrierCogPsy	TrierCogPsy_participant27
+sub-EimB0603	homo sapiens	28	m	r	14:00	22.0	Abitur	Eimer1996	TrierCogPsy	TrierCogPsy_participant28
+sub-EimB0604	homo sapiens	24	m	l	n/a	17.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant01
+sub-EimB0605	homo sapiens	19	f	r	n/a	14.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant02
+sub-EimB0606	homo sapiens	30	f	r	n/a	21.0	B.Sc.	Eimer1996	TrierKamp	TrierKamp_participant03
+sub-EimB0607	homo sapiens	35	f	r	n/a	20.0	Fachabitur	Eimer1996	TrierKamp	TrierKamp_participant04
+sub-EimB0608	homo sapiens	31	f	r	n/a	18.0	B.Sc./B.A.	Eimer1996	TrierKamp	TrierKamp_participant05
+sub-EimB0609	homo sapiens	28	f	r	n/a	18.0	M. Sc.	Eimer1996	TrierKamp	TrierKamp_participant06
+sub-EimB0610	homo sapiens	30	m	r	n/a	17.0	M.Sc.	Eimer1996	TrierKamp	TrierKamp_participant07
+sub-EimB0611	homo sapiens	20	f	l	n/a	13.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant08
+sub-EimB0612	homo sapiens	24	m	r	n/a	16.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant09
+sub-EimB0613	homo sapiens	22	f	r	n/a	16.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant10
+sub-EimB0614	homo sapiens	24	f	r	n/a	17.0	B.Sc.	Eimer1996	TrierKamp	TrierKamp_participant11
+sub-EimB0615	homo sapiens	25	f	r	n/a	18.0	B.A.	Eimer1996	TrierKamp	TrierKamp_participant12
+sub-EimB0616	homo sapiens	19	f	l	n/a	13.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant13
+sub-EimB0617	homo sapiens	28	f	r	n/a	17.0	B.A.	Eimer1996	TrierKamp	TrierKamp_participant14
+sub-EimB0618	homo sapiens	25	f	r	n/a	15.0	Fachabitur	Eimer1996	TrierKamp	TrierKamp_participant15
+sub-EimB0619	homo sapiens	19	f	r	n/a	14.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant16
+sub-EimB0620	homo sapiens	28	f	r	n/a	17.0	M.A.	Eimer1996	TrierKamp	TrierKamp_participant17
+sub-EimB0621	homo sapiens	50	f	r	n/a	12.0	Mittlere Reife	Eimer1996	TrierKamp	TrierKamp_participant18
+sub-EimB0622	homo sapiens	25	f	r	n/a	16.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant19
+sub-EimB0623	homo sapiens	20	f	r	n/a	14.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant20
+sub-EimB0624	homo sapiens	30	m	l	n/a	15.0	Fachabitur	Eimer1996	TrierKamp	TrierKamp_participant21
+sub-EimB0625	homo sapiens	25	m	l	n/a	14.0	Hauptschulabschluss	Eimer1996	TrierKamp	TrierKamp_participant22
+sub-EimB0626	homo sapiens	19	f	r	n/a	14.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant23
+sub-EimB0627	homo sapiens	29	f	r	n/a	17.0	B.A.	Eimer1996	TrierKamp	TrierKamp_participant24
+sub-EimB0628	homo sapiens	24	f	r	n/a	15.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant25
+sub-EimB0629	homo sapiens	20	f	r	n/a	13.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant26
+sub-EimB0630	homo sapiens	26	f	r	n/a	18.0	B.A.	Eimer1996	TrierKamp	TrierKamp_participant27
+sub-EimB0631	homo sapiens	27	m	r	n/a	17.0	B.Sc.	Eimer1996	TrierKamp	TrierKamp_participant28
+sub-EimB0632	homo sapiens	29	f	r	n/a	19.0	M.Sc.	Eimer1996	TrierKamp	TrierKamp_participant29
+sub-EimB0633	homo sapiens	28	m	l	n/a	18.0	B.Sc.	Eimer1996	TrierKamp	TrierKamp_participant30
+sub-EimB0634	homo sapiens	27	f	r	n/a	21.0	Mas (Master Of Applied Statistics)	Eimer1996	TrierKamp	TrierKamp_participant31
+sub-EimB0635	homo sapiens	24	m	r	n/a	17.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant32
+sub-EimB0636	homo sapiens	19	o	r	n/a	14.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant33
+sub-EimB0637	homo sapiens	19	m	r	n/a	13.0	Fachabitur	Eimer1996	TrierKamp	TrierKamp_participant34
+sub-EimB0638	homo sapiens	19	f	r	n/a	12.0	Realschulabschluss	Eimer1996	TrierKamp	TrierKamp_participant35
+sub-EimB0639	homo sapiens	18	f	r	n/a	12.0	Realschulabschluss	Eimer1996	TrierKamp	TrierKamp_participant36
+sub-EimB0640	homo sapiens	24	f	r	n/a	16.0	Abitur	Eimer1996	TrierKamp	TrierKamp_participant37
+sub-EimB0641	homo sapiens	27	o	r	n/a	18.0	B.Sc.	Eimer1996	TrierKamp	TrierKamp_participant38
+sub-EimB0642	homo sapiens	40	f	r	n/a	20.0	Promotion	Eimer1996	TrierKamp	TrierKamp_participant39
+sub-EimB0643	homo sapiens	21	f	r	10:00	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant01
+sub-EimB0644	homo sapiens	23	m	r	14:00	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant02
+sub-EimB0645	homo sapiens	19	f	a	09:30	14.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant03
+sub-EimB0646	homo sapiens	56	f	r	12:00	18.0	Degree	Eimer1996	UNIMORE	UNIMORE_participant04
+sub-EimB0647	homo sapiens	19	m	r	14:30	13.0	n/a	Eimer1996	UNIMORE	UNIMORE_participant05
+sub-EimB0648	homo sapiens	22	f	r	13:00	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant06
+sub-EimB0649	homo sapiens	20	f	r	15:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant07
+sub-EimB0650	homo sapiens	20	f	r	09:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant08
+sub-EimB0651	homo sapiens	47	f	r	12:00	14.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant09
+sub-EimB0652	homo sapiens	20	f	r	14:30	14.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant10
+sub-EimB0653	homo sapiens	21	f	r	09:30	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant11
+sub-EimB0654	homo sapiens	22	m	r	12:00	17.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant12
+sub-EimB0655	homo sapiens	20	f	r	09:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant13
+sub-EimB0656	homo sapiens	21	m	r	11:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant14
+sub-EimB0657	homo sapiens	21	m	r	14:30	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant15
+sub-EimB0658	homo sapiens	21	f	r	09:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant16
+sub-EimB0659	homo sapiens	20	f	r	11:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant17
+sub-EimB0660	homo sapiens	28	f	r	12:00	19.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant18
+sub-EimB0661	homo sapiens	20	f	r	14:00	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant19
+sub-EimB0662	homo sapiens	20	f	r	09:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant20
+sub-EimB0663	homo sapiens	21	f	a	12:00	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant21
+sub-EimB0664	homo sapiens	21	f	a	14:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant22
+sub-EimB0665	homo sapiens	22	f	a	09:30	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant23
+sub-EimB0666	homo sapiens	20	f	r	12:00	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant24
+sub-EimB0667	homo sapiens	21	f	r	14:00	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant25
+sub-EimB0668	homo sapiens	21	f	l	09:30	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant26
+sub-EimB0669	homo sapiens	21	f	r	09:30	14.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant27
+sub-EimB0670	homo sapiens	22	f	r	11:30	15.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant28
+sub-EimB0671	homo sapiens	21	f	r	14:00	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant29
+sub-EimB0672	homo sapiens	21	f	r	16:00	16.0	Diploma	Eimer1996	UNIMORE	UNIMORE_participant30
+sub-EimB0673	homo sapiens	21	f	r	12:30	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant01
+sub-EimB0674	homo sapiens	20	f	r	15:30	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant02
+sub-EimB0675	homo sapiens	20	f	r	17:30	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant03
+sub-EimB0676	homo sapiens	19	m	r	12:30	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant05
+sub-EimB0677	homo sapiens	21	m	r	15:30	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant06
+sub-EimB0678	homo sapiens	23	f	r	18:00	17.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant07
+sub-EimB0679	homo sapiens	21	f	r	09:30	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant08
+sub-EimB0680	homo sapiens	20	f	r	12:00	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant09
+sub-EimB0681	homo sapiens	23	f	r	09:30	18.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant10
+sub-EimB0682	homo sapiens	20	m	l	12:30	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant11
+sub-EimB0683	homo sapiens	20	f	r	15:30	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant12
+sub-EimB0684	homo sapiens	21	m	r	10:00	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant13
+sub-EimB0685	homo sapiens	21	f	r	12:30	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant14
+sub-EimB0686	homo sapiens	23	f	r	15:30	17.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant15
+sub-EimB0687	homo sapiens	20	f	r	09:30	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant16
+sub-EimB0688	homo sapiens	20	m	r	12:30	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant17
+sub-EimB0689	homo sapiens	21	m	r	15:30	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant18
+sub-EimB0690	homo sapiens	23	f	r	10:00	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant19
+sub-EimB0691	homo sapiens	22	f	r	13:00	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant20
+sub-EimB0692	homo sapiens	22	m	r	15:00	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant21
+sub-EimB0693	homo sapiens	22	f	r	18:00	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant22
+sub-EimB0694	homo sapiens	19	f	r	10:00	13.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant23
+sub-EimB0695	homo sapiens	20	m	r	12:00	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant24
+sub-EimB0696	homo sapiens	18	f	r	09:00	12.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant25
+sub-EimB0697	homo sapiens	19	f	r	12:00	12.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant26
+sub-EimB0698	homo sapiens	20	f	r	18:00	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant27
+sub-EimB0699	homo sapiens	30	m	r	18:00	17.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant28
+sub-EimB0700	homo sapiens	19	f	r	11:30	13.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant29
+sub-EimB0701	homo sapiens	22	f	r	14:30	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant30
+sub-EimB0702	homo sapiens	20	m	r	10:00	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant31
+sub-EimB0703	homo sapiens	19	f	r	14:00	13.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant32
+sub-EimB0704	homo sapiens	20	f	l	16:30	13.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant33
+sub-EimB0705	homo sapiens	21	f	l	17:00	14.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant34
+sub-EimB0706	homo sapiens	23	f	r	17:00	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant35
+sub-EimB0707	homo sapiens	26	m	r	17:00	18.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant36
+sub-EimB0708	homo sapiens	23	f	r	13:30	18.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant37
+sub-EimB0709	homo sapiens	28	f	r	08:30	22.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant38
+sub-EimB0710	homo sapiens	19	f	r	12:00	13.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant39
+sub-EimB0711	homo sapiens	22	m	r	10:00	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant40
+sub-EimB0712	homo sapiens	23	f	r	12:00	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant41
+sub-EimB0713	homo sapiens	23	m	r	09:30	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant42
+sub-EimB0714	homo sapiens	22	m	r	11:30	16.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant43
+sub-EimB0715	homo sapiens	21	m	r	09:30	15.0	n/a	Eimer1996	UniversityofVienna	UniversityofVienna_participant44
+sub-EimB0716	homo sapiens	39	m	r	n/a	23.0	Phd	Eimer1996	Verona	Verona_participant01
+sub-EimB0717	homo sapiens	20	f	r	n/a	18.0	Trienalle	Eimer1996	Verona	Verona_participant02
+sub-EimB0718	homo sapiens	25	f	r	n/a	19.0	Magistralle	Eimer1996	Verona	Verona_participant03
+sub-EimB0719	homo sapiens	22	m	r	n/a	18.0	Trienalle	Eimer1996	Verona	Verona_participant04
+sub-EimB0720	homo sapiens	24	f	r	n/a	16.0	Triennale	Eimer1996	Verona	Verona_participant05
+sub-EimB0721	homo sapiens	25	f	r	n/a	19.0	Diploma	Eimer1996	Verona	Verona_participant06
+sub-EimB0722	homo sapiens	25	f	r	n/a	18.0	Trienalle	Eimer1996	Verona	Verona_participant07
+sub-EimB0723	homo sapiens	23	f	l	n/a	18.0	Trienalle	Eimer1996	Verona	Verona_participant08
+sub-EimB0724	homo sapiens	19	f	r	n/a	14.0	Primo Anno Med	Eimer1996	Verona	Verona_participant09
+sub-EimB0725	homo sapiens	23	f	r	n/a	18.0	Diploma	Eimer1996	Verona	Verona_participant10
+sub-EimB0726	homo sapiens	26	m	r	n/a	19.0	Magistrale	Eimer1996	Verona	Verona_participant11
+sub-EimB0727	homo sapiens	24	f	r	n/a	16.0	Trienalle	Eimer1996	Verona	Verona_participant12
+sub-EimB0728	homo sapiens	28	f	r	n/a	19.0	Magistrale	Eimer1996	Verona	Verona_participant13
+sub-EimB0729	homo sapiens	31	m	r	n/a	19.0	Diploma	Eimer1996	Verona	Verona_participant14
+sub-EimB0730	homo sapiens	28	m	r	n/a	21.0	Magistrale	Eimer1996	Verona	Verona_participant15
+sub-EimB0731	homo sapiens	20	f	r	n/a	15.0	Diploma	Eimer1996	Verona	Verona_participant16
+sub-EimB0732	homo sapiens	21	m	l	n/a	18.0	Diploma	Eimer1996	Verona	Verona_participant17
+sub-EimB0733	homo sapiens	25	f	r	n/a	15.0	Diploma	Eimer1996	Verona	Verona_participant18
+sub-EimB0734	homo sapiens	25	f	r	n/a	18.0	Trienalle	Eimer1996	Verona	Verona_participant19
+sub-EimB0735	homo sapiens	22	m	l	n/a	17.0	4 Ano Med	Eimer1996	Verona	Verona_participant20
+sub-EimB0736	homo sapiens	31	f	r	n/a	23.0	Phd	Eimer1996	Verona	Verona_participant21
+sub-EimB0737	homo sapiens	30	m	r	n/a	18.0	Magistrale	Eimer1996	Verona	Verona_participant22
+sub-EimB0738	homo sapiens	24	f	r	n/a	19.0	Diploma	Eimer1996	Verona	Verona_participant23
+sub-EimB0739	homo sapiens	27	f	r	n/a	17.0	Triennale	Eimer1996	Verona	Verona_participant24
+sub-EimB0740	homo sapiens	21	f	r	n/a	15.0	Diploma	Eimer1996	Verona	Verona_participant25
+sub-EimB0741	homo sapiens	28	f	r	n/a	19.0	Master 	Eimer1996	Verona	Verona_participant26
+sub-EimB0742	homo sapiens	39	f	r	n/a	23.0	Phd	Eimer1996	Verona	Verona_participant27
+sub-EimB0743	homo sapiens	21	f	r	n/a	16.0	Diploma	Eimer1996	Verona	Verona_participant28
+sub-EimB0744	homo sapiens	26	f	r	n/a	18.0	Triennale	Eimer1996	Verona	Verona_participant29
+sub-EimB0745	homo sapiens	22	m	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant01
+sub-EimB0746	homo sapiens	26	m	r	n/a	19.0	Master'S Degree	Eimer1996	ZJU	ZJU_participant02
+sub-EimB0747	homo sapiens	28	m	r	n/a	22.0	Master'S Degree	Eimer1996	ZJU	ZJU_participant03
+sub-EimB0748	homo sapiens	22	f	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant04
+sub-EimB0749	homo sapiens	26	m	r	n/a	19.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant05
+sub-EimB0750	homo sapiens	22	f	l	n/a	15.0	High School	Eimer1996	ZJU	ZJU_participant06
+sub-EimB0751	homo sapiens	22	f	r	n/a	15.0	High School	Eimer1996	ZJU	ZJU_participant07
+sub-EimB0752	homo sapiens	23	f	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant08
+sub-EimB0753	homo sapiens	23	f	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant09
+sub-EimB0754	homo sapiens	22	m	r	n/a	16.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant10
+sub-EimB0755	homo sapiens	22	m	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant11
+sub-EimB0756	homo sapiens	27	f	r	n/a	18.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant12
+sub-EimB0757	homo sapiens	19	m	r	n/a	13.0	High School	Eimer1996	ZJU	ZJU_participant13
+sub-EimB0758	homo sapiens	26	m	r	n/a	19.0	Master'S Degree	Eimer1996	ZJU	ZJU_participant14
+sub-EimB0759	homo sapiens	27	f	r	n/a	19.0	Master'S Degree	Eimer1996	ZJU	ZJU_participant15
+sub-EimB0760	homo sapiens	27	m	r	n/a	20.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant16
+sub-EimB0761	homo sapiens	22	m	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant17
+sub-EimB0762	homo sapiens	19	m	r	n/a	13.0	High School	Eimer1996	ZJU	ZJU_participant18
+sub-EimB0763	homo sapiens	21	m	r	n/a	14.0	High School	Eimer1996	ZJU	ZJU_participant19
+sub-EimB0764	homo sapiens	24	f	r	n/a	17.0	High School	Eimer1996	ZJU	ZJU_participant20
+sub-EimB0765	homo sapiens	23	f	r	n/a	18.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant21
+sub-EimB0766	homo sapiens	23	m	r	n/a	17.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant22
+sub-EimB0767	homo sapiens	23	f	r	n/a	17.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant23
+sub-EimB0768	homo sapiens	26	f	r	n/a	19.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant24
+sub-EimB0769	homo sapiens	29	m	r	n/a	20.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant25
+sub-EimB0770	homo sapiens	22	f	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant26
+sub-EimB0771	homo sapiens	24	m	r	n/a	17.0	High School	Eimer1996	ZJU	ZJU_participant27
+sub-EimB0772	homo sapiens	23	m	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant28
+sub-EimB0773	homo sapiens	23	m	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant29
+sub-EimB0774	homo sapiens	24	f	r	n/a	18.0	Bachelor'S Degree	Eimer1996	ZJU	ZJU_participant30
+sub-EimB0775	homo sapiens	21	f	r	n/a	15.0	High School	Eimer1996	ZJU	ZJU_participant31
+sub-EimB0776	homo sapiens	22	m	r	n/a	16.0	High School	Eimer1996	ZJU	ZJU_participant32
+sub-EimB0777	homo sapiens	30	m	r	n/a	23.0	Master'S Degree	Eimer1996	ZJU	ZJU_participant33
+sub-EimB0778	homo sapiens	27	f	r	n/a	22.0	Master'S Degree	Eimer1996	ZJU	ZJU_participant34
+sub-EimB0779	homo sapiens	21	m	r	n/a	15.0	High School	Eimer1996	ZJU	ZJU_participant35

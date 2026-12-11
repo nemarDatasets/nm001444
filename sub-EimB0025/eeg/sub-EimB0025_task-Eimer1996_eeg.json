@@ -1,0 +1,32 @@
+{
+    "TaskName": "Eimer1996",
+    "TaskDescription": "A 100% white central fixation cross was displayed against a 55% gray background for the whole experiment (i.e., it only disappeared during breaks). In half of the experimental blocks, a letter stimulus (M or W) was presented together with either the same letter (target-only arrays) or a distractor (distractor arrays) which is an arrangement of two long and two short vertical bars. In the other experimental half, one square in a target color (blue or green) was presented together with a square of the same color (target-only arrays) or a distractor (distractor arrays) which was a yellow square. In each trial, the two stimuli appeared to the right and left of the center of the screen for 150 ms. From the onset of the stimulus array until 2000 ms after its disappearance (i.e., 2150 ms after onset), participants had to indicate which target (M or W; blue or green) they saw by pressing the left or right key of their response device, independently of the target\u2019s side.",
+    "InstitutionName": "University of Auckland",
+    "SamplingFrequency": 1000.0,
+    "PowerLineFrequency": 50.0,
+    "EEGChannelCount": 60,
+    "EOGChannelCount": 3,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "EEGPlacementScheme": "10-20",
+    "EEGReference": "FCz",
+    "EEGGround": "Fpz",
+    "SoftwareFilters": "n/a",
+    "HardwareFilters": {
+        "Highpass": {
+            "cutoff (Hz)": "DC"
+        },
+        "Lowpass": {
+            "cutoff (Hz)": 280
+        }
+    },
+    "Manufacturer": "BrainProducts",
+    "ManufacturersModelName": "actiCHamp Plus",
+    "SoftwareVersions": "BrainVision Recorder (v1.23.0003)",
+    "CapManufacturer": "BrainProducts",
+    "CapManufacturersModelName": "ActiCap Snap",
+    "RecordingDuration": 2274.719,
+    "RecordingType": "continuous"
+}

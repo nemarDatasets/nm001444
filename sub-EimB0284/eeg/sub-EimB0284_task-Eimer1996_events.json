@@ -1,0 +1,80 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "The type, category, or name of the event.",
+    "LongName": "Event category"
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
+    "LongName": "Event marker value",
+    "Levels": {
+      "71": "response/correct",
+      "72": "response/incorrect",
+      "73": "response/timeout",
+      "111": "stim/letter/M/left",
+      "112": "stim/letter/M/right",
+      "113": "stim/letter/M/both",
+      "121": "stim/letter/W/left",
+      "122": "stim/letter/W/right",
+      "123": "stim/letter/W/both",
+      "211": "stim/square/blue/left",
+      "212": "stim/square/blue/right",
+      "213": "stim/square/blue/both",
+      "221": "stim/square/green/left",
+      "222": "stim/square/green/right",
+      "223": "stim/square/green/both"
+    }
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0.",
+    "LongName": "Event sample"
+  },
+  "block": {
+    "Description": "Current block"
+  },
+  "target_identity": {
+    "Description": "Target stimulus",
+    "Levels": {
+      "M": "M",
+      "W": "W",
+      "blue": "blue",
+      "green": "green"
+    }
+  },
+  "target_location": {
+    "Description": "Location of the target in visual field",
+    "Levels": {
+      "left": "left",
+      "right": "right",
+      "both": "both"
+    }
+  },
+  "target_response_congruent": {
+    "Description": "Spatial location of the target matches with expected/correct response key; 'both' indicates that target was on both sides",
+    "Levels": {
+      "true": "true",
+      "false": "false",
+      "both": "both"
+    }
+  },
+  "response_time": {
+    "Description": "Response time in s"
+  },
+  "response_correct": {
+    "Description": "Response correctness",
+    "Levels": {
+      "true": "true",
+      "false": "false",
+      "timeout": "timeout"
+    }
+  }
+}

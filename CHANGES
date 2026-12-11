@@ -1,0 +1,29 @@
+1.0.0 2026-12-11
+  - NEMAR BIDS ingestion of 779 participants (779 BrainVision recordings, 536.52 h) from GIN doi:10.12751/g-node.crm6lj with BIDS JSON schema and scans.tsv acq_time hygiene fixes.
+
+1.1	2025-05-02
+	Add datacite.yml
+1.0	2025-05-02
+	Finalize BIDS dataset for publication
+0.10	2025-04-25
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['Verona', 'ZJU']
+0.9	2025-04-24
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['ONERA', 'TrierCogPsy', 'TrierKamp', 'UNIMORE']
+0.8	2025-04-24
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['Malaga', 'Munich', 'NCC_UGR', 'Neuruppin']
+0.7	2025-04-23
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['LSU', 'Magdeburg']
+0.6	2025-04-23
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['UniversityofVienna']
+0.5	2025-04-23
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['ItierLab', 'KHas', 'Krakow']
+0.4	2025-04-22
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['GenevaKerzel', 'GenevaKliegel', 'Gent', 'Hildesheim']
+0.3	2025-04-22
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['Essex']
+0.2	2025-04-22
+	- add hamonized task eeg data (converted to BrainVision format) - labs: ['Auckland']
+0.1	2025-04-22
+	populate participants.tsv
+0.0	2025-04-22
+	Initial setup.
