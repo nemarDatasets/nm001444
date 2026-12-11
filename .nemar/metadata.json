@@ -1,0 +1,503 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Martin Constant": {
+      "orcid": "0000-0001-9574-0674",
+      "affiliations": [
+        {
+          "name": "Faculté de Psychologie et des Sciences de l'Éducation, Université de Genève;University of Bremen;Graduate School of Systemic Neuroscience, Ludwig-Maximilians-Universität München"
+        }
+      ]
+    },
+    "Ananya Mandal": {
+      "orcid": "0000-0002-2627-0733",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Ludwig-Maximilians-Universität München;Graduate School of Systemic Neuroscience, Ludwig-Maximilians-Universität München"
+        }
+      ]
+    },
+    "Dariusz Asanowicz": {
+      "orcid": "0000-0001-7475-2086",
+      "affiliations": [
+        {
+          "name": "Institute of Psychology, Jagiellonian University"
+        }
+      ]
+    },
+    "Bartłomiej Panek": {},
+    "Ilona Kotlewska": {
+      "orcid": "0000-0002-8659-8044",
+      "affiliations": [
+        {
+          "name": "Institute of Psychology, Jagiellonian University"
+        }
+      ]
+    },
+    "Motonori Yamaguchi": {
+      "orcid": "0000-0002-8405-9741",
+      "affiliations": [
+        {
+          "name": "Centre for Brain Science, Department of Psychology, University of Essex"
+        }
+      ]
+    },
+    "Helge Gillmeister": {
+      "orcid": "0000-0001-5999-5303",
+      "affiliations": [
+        {
+          "name": "Centre for Brain Science, Department of Psychology, University of Essex"
+        }
+      ]
+    },
+    "Dirk Kerzel": {
+      "orcid": "0000-0002-2466-5221",
+      "affiliations": [
+        {
+          "name": "Faculté de Psychologie et des Sciences de l'Éducation, Université de Genève"
+        }
+      ]
+    },
+    "David Luque": {
+      "orcid": "0000-0002-3457-9204",
+      "affiliations": [
+        {
+          "name": "School of Psychology, Universidad de Málaga"
+        }
+      ]
+    },
+    "Sara Molinero": {
+      "orcid": "0000-0003-1065-2988",
+      "affiliations": [
+        {
+          "name": "School of Psychology, Universidad de Málaga"
+        }
+      ]
+    },
+    "Antonio Vázquez-Millán": {
+      "orcid": "0000-0002-7093-0575",
+      "affiliations": [
+        {
+          "name": "School of Psychology, Universidad de Málaga"
+        }
+      ]
+    },
+    "Francesca Pesciarelli": {
+      "orcid": "0000-0003-3007-4775",
+      "affiliations": [
+        {
+          "name": "University of Modena and Reggio Emilia"
+        }
+      ]
+    },
+    "Eleonora Borelli": {
+      "orcid": "0000-0002-3391-4437",
+      "affiliations": [
+        {
+          "name": "University of Modena and Reggio Emilia"
+        }
+      ]
+    },
+    "Hanane Ramzaoui": {
+      "orcid": "0000-0001-7663-7663",
+      "affiliations": [
+        {
+          "name": "Louisiana State University"
+        }
+      ]
+    },
+    "Melissa Beck": {
+      "orcid": "0000-0002-9489-7124",
+      "affiliations": [
+        {
+          "name": "Louisiana State University"
+        }
+      ]
+    },
+    "Bertille Somon": {
+      "orcid": "0000-0003-0624-9344",
+      "affiliations": [
+        {
+          "name": "DTIS, ONERA, FR-13661 Salon cedex Air"
+        }
+      ]
+    },
+    "Andrea Desantis": {},
+    "M. Concepción Castellanos": {
+      "orcid": "0000-0003-3291-714X",
+      "affiliations": [
+        {
+          "name": "Mind, Brain and Behavior Research Center (CIMCYC), Department of Experimental Psychology, University of Granada"
+        }
+      ]
+    },
+    "Elisa Martín-Arévalo": {
+      "orcid": "0000-0002-4546-6440",
+      "affiliations": [
+        {
+          "name": "Mind, Brain and Behavior Research Center (CIMCYC), Department of Experimental Psychology, University of Granada"
+        }
+      ]
+    },
+    "Greta Manini": {
+      "orcid": "0000-0002-0247-7182",
+      "affiliations": [
+        {
+          "name": "Mind, Brain and Behavior Research Center (CIMCYC), Department of Experimental Psychology, University of Granada"
+        }
+      ]
+    },
+    "Mariagrazia Capizzi": {
+      "orcid": "0000-0001-7880-7320",
+      "affiliations": [
+        {
+          "name": "Mind, Brain and Behavior Research Center (CIMCYC), Department of Experimental Psychology, University of Granada"
+        }
+      ]
+    },
+    "Ahu Gokce": {
+      "orcid": "0000-0002-5032-7007",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Kadir Has University"
+        }
+      ]
+    },
+    "Demet Özer": {
+      "orcid": "0000-0003-3230-2874",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Bilkent University;Department of Psychology, Kadir Has University"
+        }
+      ]
+    },
+    "Efe Soyman": {
+      "orcid": "0000-0003-0192-1541",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Koç University"
+        }
+      ]
+    },
+    "Ece Yılmaz": {
+      "orcid": "0009-0007-9226-9961",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Kadir Has University"
+        }
+      ]
+    },
+    "Joshua O Eayrs": {
+      "orcid": "0000-0001-8598-6064",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Liverpool John Moores University;Department of Experimental Psychology, Ghent University"
+        }
+      ]
+    },
+    "Raquel E London": {
+      "orcid": "0000-0003-1678-2556",
+      "affiliations": [
+        {
+          "name": "Department of Experimental Psychology, Ghent University"
+        }
+      ]
+    },
+    "Tabitha Steendam": {
+      "orcid": "0000-0002-7247-1798",
+      "affiliations": [
+        {
+          "name": "Department of Experimental Psychology, Ghent University"
+        }
+      ]
+    },
+    "Christian Frings": {},
+    "Bernhard Pastötter": {
+      "orcid": "0000-0001-7364-4702",
+      "affiliations": [
+        {
+          "name": "Department of Cognitive Psychology, Trier University;Institute for Cognitive and Affective Neuroscience (ICAN), Trier University"
+        }
+      ]
+    },
+    "Bence Szaszkó": {
+      "orcid": "0000-0002-3173-3325",
+      "affiliations": [
+        {
+          "name": "Department of Cognition, Emotion, and Methods, University of Vienna; Public Mental Health Research Unit, Department of Social and Preventive Medicine, Medical University of Vienna"
+        }
+      ]
+    },
+    "Pamela Baess": {
+      "orcid": "0000-0001-7404-6683",
+      "affiliations": [
+        {
+          "name": "Institute of Psychology, University of Hildesheim"
+        }
+      ]
+    },
+    "Shabnamalsadat Ayatollahi": {},
+    "Gustavo A León Montoya": {
+      "orcid": "0009-0005-5345-3323",
+      "affiliations": [
+        {
+          "name": "Institute of Psychology, University of Hildesheim"
+        }
+      ]
+    },
+    "Nicole Wetzel": {
+      "orcid": "0000-0002-2352-5366",
+      "affiliations": [
+        {
+          "name": "Leibniz Institute for Neurobiology;Magdeburg-Stendal University of Applied Sciences"
+        }
+      ]
+    },
+    "Andreas Widmann": {
+      "orcid": "0000-0003-3664-8581",
+      "affiliations": [
+        {
+          "name": "Wilhelm Wundt Institute for Psychology, Leipzig University"
+        }
+      ]
+    },
+    "Liyu Cao": {
+      "orcid": "0000-0002-1124-9579",
+      "affiliations": [
+        {
+          "name": "Department of Psychology and Behavioural Sciences, Zhejiang University; The State Key Lab of Brain-Machine Intelligence, Zhejiang University"
+        }
+      ]
+    },
+    "Xueqi Low": {
+      "orcid": "0009-0007-6939-377X",
+      "affiliations": [
+        {
+          "name": "Department of Psychology and Behavioural Sciences, Zhejiang University"
+        }
+      ]
+    },
+    "Thiago Leiros Costa": {},
+    "Leonardo Chelazzi": {},
+    "Bianca Monachesi": {
+      "orcid": "0000-0002-8867-4864",
+      "affiliations": [
+        {
+          "name": "International School for Advanced Studies - SISSA;University of Verona"
+        }
+      ]
+    },
+    "Siri-Maria Kamp": {
+      "orcid": "0000-0002-5440-3441",
+      "affiliations": [
+        {
+          "name": "Neurocognitive Psychology Unit, Trier University;Institute for Cognitive and Affective Neuroscience (ICAN), Trier University"
+        }
+      ]
+    },
+    "Luisa Knopf": {
+      "orcid": "0000-0002-9709-3922",
+      "affiliations": [
+        {
+          "name": "Neurocognitive Psychology Unit, Trier University;Institute for Cognitive and Affective Neuroscience (ICAN), Trier University"
+        }
+      ]
+    },
+    "Roxane J. Itier": {
+      "orcid": "0000-0001-6460-5218",
+      "affiliations": [
+        {
+          "name": "Psychology Department, University of Waterloo"
+        }
+      ]
+    },
+    "Johannes Meixner": {
+      "orcid": "0000-0001-6772-6429",
+      "affiliations": [
+        {
+          "name": "Brandenburg Medical School Theodor Fontane"
+        }
+      ]
+    },
+    "Kerstin Jost": {},
+    "André Botes": {
+      "orcid": "0009-0007-5920-0567",
+      "affiliations": [
+        {
+          "name": "University of Auckland"
+        }
+      ]
+    },
+    "Carley Braddock": {
+      "orcid": "0009-0005-3906-8875",
+      "affiliations": [
+        {
+          "name": "University of Auckland"
+        }
+      ]
+    },
+    "Danqi Li": {},
+    "Alicja Nowacka": {
+      "orcid": "0009-0005-4361-3143",
+      "affiliations": [
+        {
+          "name": "University of Auckland"
+        }
+      ]
+    },
+    "Marlo Quenault": {},
+    "Daniele Scanzi": {
+      "orcid": "0000-0002-8783-466X",
+      "affiliations": [
+        {
+          "name": "University of Auckland"
+        }
+      ]
+    },
+    "Tamar Torrance": {
+      "orcid": "0009-0009-2465-8249",
+      "affiliations": [
+        {
+          "name": "University of Auckland"
+        }
+      ]
+    },
+    "Paul M Corballis": {},
+    "Gianvito Laera": {
+      "orcid": "0000-0002-0589-7334",
+      "affiliations": [
+        {
+          "name": "Faculty of Psychology and Educational Sciences, University of Geneva; Centre for the Interdisciplinary Study of Gerontology and Vulnerability, University of Geneva"
+        }
+      ]
+    },
+    "Matthias Kliegel": {
+      "orcid": "0000-0002-2001-2522",
+      "affiliations": [
+        {
+          "name": "Faculty of Psychology and Educational Sciences, University of Geneva; Centre for the Interdisciplinary Study of Gerontology and Vulnerability, University of Geneva"
+        }
+      ]
+    },
+    "Dominik Welke": {
+      "orcid": "0000-0002-5529-1998",
+      "affiliations": [
+        {
+          "name": "School of Psychology, University of Leeds"
+        }
+      ]
+    },
+    "Faisal Mushtaq": {
+      "orcid": "0000-0001-7881-1127",
+      "affiliations": [
+        {
+          "name": "School of Psychology, University of Leeds;NIHR Leeds Biomedical Research Centre"
+        }
+      ]
+    },
+    "Yuri G Pavlov": {
+      "orcid": "0000-0002-3896-5145",
+      "affiliations": [
+        {
+          "name": "University of Tuebingen"
+        }
+      ]
+    },
+    "Heinrich R Liesefeld": {
+      "orcid": "0000-0003-4551-8607",
+      "affiliations": [
+        {
+          "name": "University of Bremen;Graduate School of Systemic Neuroscience, Ludwig-Maximilians-Universität München"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.12751/g-node.crm6lj",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.31234/osf.io/3472y_v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2021.03.013",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001444",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001444",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "DFG",
+      "award_number": "PA 4005/1-1"
+    },
+    {
+      "funder_name": "BBSRC",
+      "award_number": "BB/X008428/1"
+    }
+  ],
+  "title": "EEGManyLabs - Replication Raw Dataset - Eimer1996",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "335 GB (1560 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Multi-laboratory raw EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component, an electrophysiological marker of attentional selectivity. It comprises continuous BrainVision recordings from 779 participants collected at multiple international laboratories with site-specific hardware and channel layouts. Trigger codes and channel names were harmonized and the data organized in BIDS format.",
+  "methods_description": "Raw EEG was recorded at multiple laboratories using site-specific amplifiers, sampling rates, channel layouts and online references. Data were curated with MNE-BIDS and custom code, harmonizing trigger codes and channel names, and exported to BrainVision BIDS format. Acquisition dates were removed for deidentification.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "N2pc"
+    },
+    {
+      "term": "attentional selectivity"
+    },
+    {
+      "term": "replication"
+    },
+    {
+      "term": "multi-site"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "c940a4c349310b069b6f5aa02c0bc9c535bac3d47bbc1bed6498ccc94340b865"
+}
