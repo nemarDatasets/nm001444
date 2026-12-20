@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "EEGManyLabs - Replication Raw Dataset - Eimer1996",
+  "description": "A multi-laboratory raw scalp EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component of attentional selectivity. It comprises 779 participants' continuous BrainVision recordings, about 536 hours in total, contributed by many international laboratories with differing hardware, channel layouts, and sampling rates. Trigger codes and channel names were harmonized and the data are organized in BIDS format.",
+  "methods_description": "Raw EEG was recorded at multiple laboratories using site-specific amplifiers, with 19 to 72 channels and sampling rates of 500 to 2048 Hz. Recordings were not re-referenced. Data were curated with MNE-BIDS and custom code, trigger codes and channel names were harmonized, and recordings were exported to BrainVision BIDS format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Martin Constant": {
       "orcid": "0000-0001-9574-0674",
@@ -413,6 +418,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "N2pc"
+    },
+    {
+      "term": "attentional selectivity"
+    },
+    {
+      "term": "replication"
+    },
+    {
+      "term": "multi-laboratory study"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.crm6lj",
@@ -450,14 +477,11 @@
       "award_number": "BB/X008428/1"
     }
   ],
-  "title": "EEGManyLabs - Replication Raw Dataset - Eimer1996",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "335 GB (1560 files)"
   ],
@@ -468,36 +492,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Multi-laboratory raw EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component, an electrophysiological marker of attentional selectivity. It comprises continuous BrainVision recordings from 779 participants collected at multiple international laboratories with site-specific hardware and channel layouts. Trigger codes and channel names were harmonized and the data organized in BIDS format.",
-  "methods_description": "Raw EEG was recorded at multiple laboratories using site-specific amplifiers, sampling rates, channel layouts and online references. Data were curated with MNE-BIDS and custom code, harmonizing trigger codes and channel names, and exported to BrainVision BIDS format. Acquisition dates were removed for deidentification.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "N2pc"
-    },
-    {
-      "term": "attentional selectivity"
-    },
-    {
-      "term": "replication"
-    },
-    {
-      "term": "multi-site"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "c940a4c349310b069b6f5aa02c0bc9c535bac3d47bbc1bed6498ccc94340b865"
+  "source_hash": "275801b63ac15d43ff60e0879e8530208a302e1bd19829538b7edf3dfb743e68"
 }
