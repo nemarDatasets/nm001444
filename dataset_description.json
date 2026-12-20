@@ -3,6 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
+  "EthicsApprovals": "Each contributing laboratory obtained approval from its local institutional ethics committee/IRB, and participants provided informed consent, including explicit consent for public data sharing via Open Brain Consent or locally adapted institutional forms, prior to data collection.",
   "Authors": [
     "Martin Constant",
     "Ananya Mandal",
@@ -78,7 +79,7 @@
       "CodeURL": "https://github.com/dominikwelke/EEGManyLabs-tools"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "ReferencesAndLinks": [
     "https://doi.org/10.31234/osf.io/3472y_v2",
     "https://doi.org/10.1016/j.cortex.2021.03.013"

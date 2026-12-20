@@ -38,9 +38,6 @@
   "lab": {
     "Description": "EEGManyLabs replication Team ID"
   },
-  "old_id": {
-    "Description": "Original Participant ID during EEGManyLabs data collection; usually the Team ID + running index"
-  },
   "education_year": {
     "Description": "Total years of education; self report"
   },

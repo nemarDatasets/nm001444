@@ -1,4 +1,7 @@
-1.0.0 2026-12-11
+1.0.1	2026-12-20
+	- Added EthicsApprovals per the EEGManyLabs protocol (10.1016/j.cortex.2021.03.013) and Constant et al. (10.31234/osf.io/3472y_v2); removed the old_id column from participants.tsv and participants.json; documented all per-recording channel counts and sampling rates plus Directory layout in README.md; verified the official CC-BY-4.0 LICENSE.
+
+1.0.0	2026-12-11
   - NEMAR BIDS ingestion of 779 participants (779 BrainVision recordings, 536.52 h) from GIN doi:10.12751/g-node.crm6lj with BIDS JSON schema and scans.tsv acq_time hygiene fixes.
 
 1.1	2025-05-02
