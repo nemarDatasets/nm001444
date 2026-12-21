@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEGManyLabs - Replication Raw Dataset - Eimer1996",
-  "description": "A multi-laboratory raw scalp EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component of attentional selectivity. It comprises 779 participants' continuous BrainVision recordings, about 536 hours in total, contributed by many international laboratories with differing hardware, channel layouts, and sampling rates. Trigger codes and channel names were harmonized and the data are organized in BIDS format.",
-  "methods_description": "Raw EEG was recorded at multiple laboratories using site-specific amplifiers, with 19 to 72 channels and sampling rates of 500 to 2048 Hz. Recordings were not re-referenced. Data were curated with MNE-BIDS and custom code, trigger codes and channel names were harmonized, and recordings were exported to BrainVision BIDS format.",
+  "description": "A multi-laboratory raw scalp EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component, an index of attentional selectivity. It comprises 779 participants' continuous BrainVision recordings contributed by multiple international laboratories with differing hardware, channel layouts and sampling rates. Trigger codes and channel names were harmonized and the data organized in BIDS format.",
+  "methods_description": "Raw EEG was recorded at multiple laboratories using site-specific amplifiers, with channel counts from 19 to 72 and sampling rates of 500 to 2048 Hz, and was not re-referenced. Data were curated with MNE-BIDS and custom code, with harmonized trigger codes and channel names, and exported to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -435,6 +435,11 @@
       "term": "multi-laboratory study"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "Attention",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
@@ -495,5 +500,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "275801b63ac15d43ff60e0879e8530208a302e1bd19829538b7edf3dfb743e68"
+  "source_hash": "0e801e22ef352974d7f5877aac3ff7ab1f9c40992ad3f130ce0869b1e3e8ddd5"
 }
