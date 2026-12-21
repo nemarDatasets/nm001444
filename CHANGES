@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+  - Documented auxiliary EOG channel type alongside EEG across all 779 recordings in README.md and bumped Version.
+
 1.0.2	2026-12-21
   - Formatted EthicsApprovals as a BIDS array in dataset_description.json and bumped Version.
 
