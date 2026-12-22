@@ -2,9 +2,9 @@
 
 Automated signal quality and feasibility summary for `EEGManyLabs - Replication Raw Dataset - Eimer1996`.
 
-- **QC Status**: PASSED
 - **Dataset ID**: `nm001444`
-- **Dataset Version**: `1.0.4`
+- **Dataset Version**: `1.0.5`
+- **QC Status**: PASSED
 - **Modality**: EEG
 - **Channel Types**: EEG (41,571 channels) and EOG (2,773 channels) across 779 recordings
 - **Tier**: light
