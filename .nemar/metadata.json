@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGManyLabs - Replication Raw Dataset - Eimer1996",
-  "description": "A multi-laboratory raw scalp EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component of attentional selectivity. It comprises 779 participants recorded across many international laboratories, with more than 500 hours of continuous BrainVision data. Recordings use heterogeneous amplifier systems, channel layouts and sampling rates (500-2048 Hz), with harmonized triggers and channel names and BIDS-formatted events.",
-  "methods_description": "Raw EEG was collected by multiple labs using BrainProducts, BioSemi, NeurOne and Compumedics Neuroscan systems with 16-68 EEG channels plus 3-4 EOG channels. Recordings were not re-referenced. Data were curated with MNE-BIDS and custom code, harmonizing trigger codes and channel names and exporting to BrainVision format.",
+  "description": "A multi-laboratory raw scalp EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component, an index of attentional selectivity. It comprises 779 participants recorded across many international labs, with continuous BrainVision recordings and harmonized event codes and channel names. The data are formatted according to BIDS.",
+  "methods_description": "Raw EEG was recorded by multiple laboratories using different systems (BrainProducts, BioSemi, NeurOne, Compumedics Neuroscan), with 16-68 EEG channels plus 3-4 EOG channels and sampling rates of 500-2048 Hz. Recordings were not re-referenced. Trigger codes and channel names were harmonized, and the data were converted to BrainVision BIDS format using MNE-BIDS and custom code.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -128,7 +128,9 @@
         }
       ]
     },
-    "Andrea Desantis": {},
+    "Andrea Desantis": {
+      "orcid": "0000-0003-2823-5031"
+    },
     "M. Concepción Castellanos": {
       "orcid": "0000-0003-3291-714X",
       "affiliations": [
@@ -242,7 +244,9 @@
         }
       ]
     },
-    "Shabnamalsadat Ayatollahi": {},
+    "Shabnamalsadat Ayatollahi": {
+      "orcid": "0009-0009-4908-8019"
+    },
     "Gustavo A León Montoya": {
       "orcid": "0009-0005-5345-3323",
       "affiliations": [
@@ -368,7 +372,9 @@
         }
       ]
     },
-    "Paul M Corballis": {},
+    "Paul M Corballis": {
+      "orcid": "0000-0001-9699-3999"
+    },
     "Gianvito Laera": {
       "orcid": "0000-0002-0589-7334",
       "affiliations": [
@@ -426,7 +432,7 @@
       "term": "N2pc"
     },
     {
-      "term": "visual attention"
+      "term": "attentional selectivity"
     },
     {
       "term": "replication"
@@ -435,7 +441,9 @@
       "term": "multi-site"
     },
     {
-      "term": "EEGManyLabs"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -447,7 +455,7 @@
     {
       "identifier": "10.31234/osf.io/3472y_v2",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.cortex.2021.03.013",
@@ -486,7 +494,7 @@
     "eeg"
   ],
   "sizes": [
-    "335 GB (1560 files)"
+    "335 GB (1559 files)"
   ],
   "formats": [
     ".eeg",
@@ -498,5 +506,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8f3c2a5929359e59768f0d94209f92c10caeed50db51bb8d40adaeabf352b9ae"
+  "source_hash": "a6bd756fa214fa992f98b46fa371468225738bb8ae12af57f927466a2a9ada21"
 }
