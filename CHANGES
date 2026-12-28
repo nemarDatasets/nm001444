@@ -1,4 +1,5 @@
 1.0.5	2026-12-22
+  - Ethics text replaced by the exact sentence of the source dataset; GIN repository named as the source; published replication paper (10.1016/j.cortex.2025.05.014) added.
   - Regenerated derivatives/neuralreport (report.html, summary.json, README.md) on the current revision with regular-Git tracking (.gitattributes) and verified sample human EEG signals across sub-EimB0001..sub-EimB0003.
 
 1.0.4	2026-12-22

@@ -6,11 +6,11 @@ This is a multi-laboratory raw scalp electroencephalography (`EEG`) dataset from
 
 The 779 recordings use the following exact per-recording total channel counts (EEG + EOG): **19, 31, 33, 38, 63, 64, 69, 70, and 72 channels** (comprising **16, 27, 28, 30, 34, 59, 60, 61, 66, and 68** EEG channels plus **3 or 4** auxiliary EOG channels per recording across BrainProducts, BioSemi, NeurOne, and Compumedics Neuroscan systems; **41,571** EEG channels and **2,773** EOG channels in total across all 779 `*_channels.tsv` files). The exact sampling rates represented are **500, 512, 1000, 1024, and 2048 Hz**. These values were verified from the 779 `sub-*/eeg/*_eeg.json` and `*_channels.tsv` files.
 
-The dataset is organized from the source record at `doi:10.12751/g-node.crm6lj` (version `1.0`, `CC-BY-4.0`), with the EEGManyLabs Stage-2 replication preprint by Constant et al. (2025, `doi:10.31234/osf.io/3472y_v2`) and the EEGManyLabs protocol by Pavlov et al. (2021, *Cortex*, `doi:10.1016/j.cortex.2021.03.013`) as references.
+The dataset is organized from the source record at `doi:10.12751/g-node.crm6lj` (version `1.0`, `CC-BY-4.0`), with the replication paper by Constant et al. (2025, *Cortex*, `doi:10.1016/j.cortex.2025.05.014`), its Stage-2 preprint (`doi:10.31234/osf.io/3472y_v2`) and the EEGManyLabs protocol by Pavlov et al. (2021, *Cortex*, `doi:10.1016/j.cortex.2021.03.013`) as references.
 
 ## Ethics
 
-This decentralized, multi-laboratory study followed local institutional requirements. Each participating laboratory obtained the necessary approval from its local institutional ethics committee/IRB, and participants provided informed consent before data collection, including explicit consent for public data sharing through Open Brain Consent or locally adapted institutional forms. See Pavlov et al. (2021, `doi:10.1016/j.cortex.2021.03.013`) and Constant et al. (2025, `doi:10.31234/osf.io/3472y_v2`). No individual approval numbers are asserted here.
+The source dataset states: "Ethics approvals obtained by the replicating labs; see replication paper for details."
 
 ## Multi-Site Harmonization and Curation Notes
 
@@ -45,7 +45,9 @@ derivatives/neuralreport/
 
 ## Source Links
 
+- **Source repository (GIN)**: https://gin.g-node.org/EEGManyLabs/EEGManyLabs_Replication_Eimer1996_Raw
 - **Upstream Dataset**: https://doi.org/10.12751/g-node.crm6lj (`doi:10.12751/g-node.crm6lj`, `CC-BY-4.0`)
+- **Replication Paper**: https://doi.org/10.1016/j.cortex.2025.05.014
 - **Replication Preprint**: https://doi.org/10.31234/osf.io/3472y_v2
 - **EEGManyLabs Protocol**: https://doi.org/10.1016/j.cortex.2021.03.013
 
