@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGManyLabs - Replication Raw Dataset - Eimer1996",
-  "description": "A multi-laboratory raw EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component, an index of attentional selectivity. It comprises 779 participants recorded across many international laboratories using different amplifier systems, sampling rates, and channel layouts. Recordings are provided in BIDS format (BrainVision) with harmonized trigger codes and channel names.",
-  "methods_description": "Continuous scalp EEG with 3-4 auxiliary EOG channels was recorded at multiple sites using BrainProducts, BioSemi, NeurOne, and Compumedics Neuroscan systems at sampling rates of 500-2048 Hz. Data were curated with MNE-BIDS and custom code, harmonizing trigger codes and channel names, without re-referencing, and exported to BrainVision format.",
+  "description": "A multi-laboratory raw scalp EEG dataset from the #EEGManyLabs direct replication of Experiment 2 of Eimer (1996) on the N2pc component of attentional selectivity. It comprises 779 participants recorded across many international laboratories, with more than 500 hours of continuous BrainVision data. Recordings use heterogeneous amplifier systems, channel layouts and sampling rates (500-2048 Hz), with harmonized triggers and channel names and BIDS-formatted events.",
+  "methods_description": "Raw EEG was collected by multiple labs using BrainProducts, BioSemi, NeurOne and Compumedics Neuroscan systems with 16-68 EEG channels plus 3-4 EOG channels. Recordings were not re-referenced. Data were curated with MNE-BIDS and custom code, harmonizing trigger codes and channel names and exporting to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -426,16 +426,16 @@
       "term": "N2pc"
     },
     {
-      "term": "attentional selectivity"
+      "term": "visual attention"
     },
     {
       "term": "replication"
     },
     {
-      "term": "multi-laboratory"
+      "term": "multi-site"
     },
     {
-      "term": "event-related potentials"
+      "term": "EEGManyLabs"
     }
   ],
   "related_identifiers": [
@@ -462,6 +462,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001444",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2025.05.014",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -493,5 +498,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "25d7803aff0da062706a600696dcb9bc0a6fc979d01cf2bd9f6c03bb1590e9bb"
+  "source_hash": "8f3c2a5929359e59768f0d94209f92c10caeed50db51bb8d40adaeabf352b9ae"
 }
